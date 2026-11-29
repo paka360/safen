@@ -1,3 +1,4 @@
+from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -23,6 +24,16 @@ class Settings(BaseSettings):
     environment: str = "development"  # set to "production" when deployed
     cookie_secure: bool = False  # True in production (HTTPS)
     cookie_samesite: str = "lax"  # "none" if frontend and API are on different sites
+
+    @field_validator("database_url")
+    @classmethod
+    def use_psycopg2(cls, v: str) -> str:
+        """Hosts (Neon, Render, Heroku-style) hand out plain postgres:// or postgresql:// addresses.
+        SQLAlchemy 2.1 would pick a different driver from the one we install, so name psycopg2 explicitly."""
+        for prefix in ("postgres://", "postgresql://"):
+            if v.startswith(prefix):
+                return "postgresql+psycopg2://" + v[len(prefix):]
+        return v
 
 
 settings = Settings()

@@ -101,3 +101,13 @@ def test_seed_and_import_never_overwrite_edits():
         seed.run(refresh=True); import_legal.run(refresh=True)
     with SessionLocal() as db:
         assert db.query(Organisation).filter_by(slug="fida-ghana").one().name == "FIDA Ghana"
+
+
+def test_plain_postgres_addresses_use_the_installed_driver():
+    from app.core.config import Settings
+    for given in ("postgresql://u:p@h/db?sslmode=require", "postgres://u:p@h/db"):
+        url = Settings(database_url=given).database_url
+        assert url.startswith("postgresql+psycopg2://u:p@h/db")
+    keep = "postgresql+psycopg2://u:p@h/db"
+    assert Settings(database_url=keep).database_url == keep
+    assert Settings(database_url="sqlite://").database_url == "sqlite://"
