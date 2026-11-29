@@ -1,11 +1,19 @@
-# Deployment: Render (backend + database) and Vercel (website)
+# Deployment, free version: Neon (database) + Render (backend) + Vercel (website)
 
 Screens and button names on these sites change. Follow the intent of each step if a label differs.
 
+## What is free, and the catch
+| Service | Free plan | Catch |
+|---|---|---|
+| Neon (database) | Yes, no card | 0.5 GB storage. The database naps when idle, so the first request after a quiet spell is about a second slower. |
+| Render (backend) | Yes | **The server sleeps after about 15 minutes without visits and takes 30-60 seconds to wake.** Step 5 below keeps it awake. Free instances have a monthly hour allowance. |
+| Vercel (website) | Yes | The free "Hobby" plan is meant for personal, non-commercial use. Read Vercel's current terms to check your organisation qualifies. |
+| Gemini (assistant) | Free tier | **Google's terms for free-tier use may let Google use submitted text to improve its products.** Women may type sensitive things. Read Google's current Gemini API terms before switching the assistant on, say so on the Privacy page, and move to a paid tier for a real launch. |
+
+For a live site that people in danger rely on, plan to move to paid plans: the sleeping server and the free-tier limits are not good enough long term.
+
 ## Before you start
-- A GitHub account, a Render account, a Vercel account.
-- A Google AI (Gemini) API key and the model name you tested locally.
-- The project folder on your computer.
+A GitHub account. Your project folder. Your Gemini API key and model name.
 
 ## 1. Put the project on GitHub
 In a terminal inside the project folder:
@@ -13,39 +21,62 @@ In a terminal inside the project folder:
 git init
 git add .
 git commit -m "SAFEN first release"
+git branch -M main
+git remote add origin <address GitHub shows you>
+git push -u origin main
 ```
-Create an empty **private** repository on github.com, then run the two commands GitHub shows (`git remote add origin ...` and `git push -u origin main`). Your `.env` files are ignored by git, so no secrets are uploaded. Check that no `.env` appears in the repository on github.com.
+Create the repository on github.com first, as **private** and empty. Afterwards check that no `.env` file appears in it.
 
-## 2. Backend and database on Render
-1. On render.com choose **New**, then **Blueprint**, and select the repository. Render reads `render.yaml`.
-2. Before confirming, open `render.yaml` and check the plan names against Render's current plans. Do not use a free database for the live site: free databases expire after 30 days.
-3. Render asks for values marked secret: `GEMINI_API_KEY`, `GEMINI_MODEL`, `BOOTSTRAP_ADMIN_EMAIL`, `BOOTSTRAP_ADMIN_PASSWORD` (at least 12 characters, a long unique password).
-4. Wait for the first deploy. It runs the database migrations, creates the starter organisations and imports the legal drafts (all unreviewed and hidden).
-5. Open `https://YOUR-API-NAME.onrender.com/api/health`. You should see `{"status":"ok"}`.
+## 2. Database on Neon
+1. Go to neon.com and sign up with GitHub. No card is asked for the free plan.
+2. Create a project (any name, pick the region nearest your visitors).
+3. On the project's dashboard find the **Connection string** and copy it. It looks like `postgresql://user:password@host/dbname?sslmode=require`. Keep `?sslmode=require` at the end. Treat it like a password.
 
-If the deploy fails with "Unsafe production settings", read the message: it names the setting to fix.
+## 3. Backend on Render (free)
+**Option A, from the blueprint file:** on render.com choose **New**, then **Blueprint**, pick the repository. Render reads `render.yaml` (free plan only).
+**Option B, by hand:** choose **New**, then **Web Service**, pick the repository, and set:
+| Setting | Value |
+|---|---|
+| Root Directory | `backend` |
+| Runtime | Python |
+| Build Command | `pip install -r requirements.txt` |
+| Start Command | `sh start.sh` |
+| Instance Type | **Free** |
+| Health Check Path | `/api/health` |
 
-## 3. Website on Vercel
-1. In `frontend/vercel.json`, replace `YOUR-API-NAME.onrender.com` with your Render address. Commit and push.
-2. On vercel.com choose **Add New**, then **Project**, and import the repository.
-3. Set **Root Directory** to `frontend`. The framework should be detected as Vite. No environment variables are needed.
-4. Deploy, then open the address Vercel gives you. The homepage should load, and Emergency help should list organisations.
-5. On Render, set `CORS_ORIGINS` to your Vercel address (no trailing slash) and let it redeploy.
+Then add these environment variables:
+| Name | Value |
+|---|---|
+| `DATABASE_URL` | the Neon connection string |
+| `ENVIRONMENT` | `production` |
+| `COOKIE_SECURE` | `true` |
+| `COOKIE_SAMESITE` | `lax` |
+| `JWT_SECRET` | a long random string, at least 32 characters |
+| `PYTHON_VERSION` | `3.12.8` (confirm Render supports it) |
+| `GEMINI_API_KEY`, `GEMINI_MODEL` | your values |
+| `BOOTSTRAP_ADMIN_EMAIL`, `BOOTSTRAP_ADMIN_PASSWORD` | your first admin (password at least 12 characters) |
 
-## 4. First sign-in
-1. Go to `https://YOUR-SITE/admin` and sign in with the bootstrap email and password.
-2. **Immediately** delete `BOOTSTRAP_ADMIN_EMAIL` and `BOOTSTRAP_ADMIN_PASSWORD` in Render's environment settings.
-3. The admin panel cannot create other staff accounts yet. To add your reviewer and editors, run this on your own computer with the live database's *external* connection string (from the database page on Render):
+Deploy. When it is live, open `https://YOUR-API-NAME.onrender.com/api/health`. You should see `{"status":"ok"}`. If Render asks for a card even for the Free type, stop and use a different backend host; do not add a paid plan by accident.
+
+## 4. Website on Vercel
+1. In `frontend/vercel.json`, replace `YOUR-API-NAME.onrender.com` with your Render address (no `https://`). Commit and push.
+2. On vercel.com choose **Add New**, then **Project**, import the repository, set **Root Directory** to `frontend`, framework **Vite**, and deploy. No environment variables.
+3. On Render, set `CORS_ORIGINS` to your Vercel address (no trailing slash).
+
+## 5. Keep the free backend awake
+1. Sign up at uptimerobot.com (free, no card).
+2. Add a monitor of type **HTTP(s)**, URL `https://YOUR-API-NAME.onrender.com/api/health`, interval 5 minutes.
+3. This stops the server falling asleep, so visitors don't wait a minute. It uses your free monthly instance hours, which are enough for one server.
+
+## 6. First sign-in
+Go to `https://YOUR-SITE/admin`, sign in with the bootstrap email and password, then **immediately delete** `BOOTSTRAP_ADMIN_EMAIL` and `BOOTSTRAP_ADMIN_PASSWORD` on Render. To add your reviewer, run on your own computer:
 ```
 cd backend
-DATABASE_URL="<external connection string>" python -m app.database.create_admin reviewer@example.com reviewer
+DATABASE_URL="<Neon connection string>" python -m app.database.create_admin reviewer@example.com reviewer
 ```
-It asks for a password. Roles: `editor`, `reviewer`, `admin`.
 
-## 5. Custom domain, backups, monitoring
-- Add your own domain in Vercel's domain settings. HTTPS is automatic.
-- Confirm daily database backups are on for your Render database plan, and practise one restore.
-- Set up an uptime monitor on `https://YOUR-SITE/api/health` that alerts a person by phone or email.
+## Backups
+Free Neon plans keep only a short history. Before the reviewer starts, decide how often to export the database (Neon's dashboard or `pg_dump`) and keep a copy off the platform.
 
-## Updating the site later
-Push to GitHub. Both platforms redeploy. Reviewers' edits are safe: starter data is only created when missing.
+## Updating later
+Push to GitHub. Render and Vercel redeploy. Reviewers' edits are safe: starter data is only created when missing.
