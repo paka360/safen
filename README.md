@@ -1,0 +1,35 @@
+# SAFEN: Safety, Access, Freedom and Empowerment Network
+
+Safety and support information for women in Ghana. Mobile-first, no accounts for visitors. React + Vite + Tailwind frontend, FastAPI + PostgreSQL backend, Gemini-powered assistant that answers only from reviewed content.
+
+## Run it locally
+Terminal 1:
+```
+docker compose up -d
+cp .env.example backend/.env
+cd backend
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+alembic upgrade head
+python -m app.database.seed
+python -m app.database.import_legal
+python -m app.database.create_admin you@example.com reviewer
+uvicorn app.main:app --reload
+```
+Terminal 2:
+```
+cd frontend
+npm install
+npm run dev
+```
+Open http://localhost:5173 (staff sign-in at /admin). Tests: `cd backend && pytest`.
+
+To preview the site as if content were reviewed, add `PREVIEW_AS_REVIEWED=true` to `backend/.env`. To see why the assistant is not answering: `python -m app.database.assistant_check`.
+
+## Documentation
+- `documentation/deployment.md`: put it online
+- `documentation/launch-checklist.md`: what must be true before announcing it
+- `documentation/architecture.md`, `database.md`, `api.md`
+
+## Rules the code enforces
+Unverified contacts are hidden. Drafts are hidden. The assistant never uses drafts. Chats are never stored. Editing verified data removes verification. Production refuses to start with preview or draft-showing switches on.

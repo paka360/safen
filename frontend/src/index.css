@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  body { @apply bg-paper font-sans text-lg leading-relaxed text-ink; }
+  h1, h2, h3 { @apply font-display font-bold leading-tight text-ink; }
+  :focus-visible { outline: 3px solid #D9822B; outline-offset: 2px; }
+}
+@keyframes drift-a { to { transform: translate3d(60px, -90px, 0) rotate(10deg); } }
+@keyframes drift-b { to { transform: translate3d(-70px, 60px, 0) rotate(-9deg); } }
+@keyframes drift-c { to { transform: translate3d(50px, 80px, 0) rotate(8deg); } }
+.adinkra { position: absolute; animation-timing-function: ease-in-out; animation-iteration-count: infinite; animation-direction: alternate; }
+@media (prefers-reduced-motion: reduce) { .adinkra { animation: none !important; } }
+/* Low-data mode: no floating symbols, no animation */
+html[data-lowdata="true"] .adinkra-layer { display: none; }
