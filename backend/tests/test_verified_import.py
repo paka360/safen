@@ -55,10 +55,10 @@ def test_articles_are_published_in_workbook_order_with_paragraphs():
     assert "**Status:** Proposed (not in force)" in body and "\n\n" in body and "**Source:**" in body
 
 
-def test_each_emergency_number_is_listed_once():
+def test_danger_box_shows_only_general_police_and_ambulance():
     with SessionLocal() as db:
         values = [n["value"] for n in verified_emergency_numbers(db)]
-    assert sorted(values) == ["112", "18555", "191", "193"]
+    assert values == ["112", "191", "193"]  # 18555 is verified but not shown here
 
 
 def test_assistant_search_finds_the_verified_articles():
