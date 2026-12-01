@@ -4,7 +4,7 @@ import { formatDate, getArticles } from '../../services/api.js'
 import PageHeader, { TONES } from '../layout/PageHeader.jsx'
 import HelpBlock from './HelpBlock.jsx'
 
-const GROUPS = { law: 'Ghanaian laws', international: 'International commitments', 'what you can do': 'What you can do', reporting: 'Reporting and getting help' }
+const GROUPS = { start: 'Start here', about: 'About this page', law: 'Ghanaian laws', international: 'International commitments', 'what you can do': 'What you can do', reporting: 'Reporting and getting help' }
 
 export default function ContentList({ kind, base, title, intro, tone }) {
   const [res, setRes] = useState(null)

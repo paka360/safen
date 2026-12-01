@@ -3,6 +3,13 @@
 Do not announce the site until every box in sections 1 and 2 is ticked.
 
 ## 1. Content (reviewer and lawyer)
+Loaded from the verified workbook (21 organisations, 27 articles). Still open:
+- [ ] Health pages: the workbook itself says they need a professional medical review before launch.
+- [ ] The Safety section has no verified pages yet (practical guidance such as grooming, sextortion and keeping evidence is in the verified legal PDF but not in the workbook).
+- [ ] Mental Health Authority has no verified contact details, so it is not listed.
+- [ ] Test the DOVVSU web link (the source PDF split it across two lines).
+- [ ] Check the 112 and 193 ambulance numbers are both right.
+
 - [ ] Every published legal article checked against the gazetted Acts, section numbers included.
 - [ ] Women-focused legal topics added or consciously left out: property and inheritance, marriage and family, workplace harassment.
 - [ ] Health articles written from Ghana Health Service or WHO sources and approved by a health professional.

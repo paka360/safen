@@ -11,8 +11,7 @@ cd backend
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 alembic upgrade head
-python -m app.database.seed
-python -m app.database.import_legal
+python -m app.database.import_verified   # loads the verified directory and articles (runs once)
 python -m app.database.create_admin you@example.com reviewer
 uvicorn app.main:app --reload
 ```
@@ -22,9 +21,9 @@ cd frontend
 npm install
 npm run dev
 ```
-Open http://localhost:5173 (staff sign-in at /admin). Tests: `cd backend && pytest`.
+Open http://localhost:5173 (staff sign-in at /admin). Tests: `cd backend && pytest` (they use a separate `<database>_test` database, created automatically, so your real data is never touched).
 
-To preview the site as if content were reviewed, add `PREVIEW_AS_REVIEWED=true` to `backend/.env`. To see why the assistant is not answering: `python -m app.database.assistant_check`.
+The content is in `backend/content/verified_content.json` (made from the reviewed workbook next to it). `import_verified --force` re-applies it and overwrites later admin edits to those items. Do not leave `PREVIEW_AS_REVIEWED` or `SHOW_UNREVIEWED` on: real content is now verified. To see why the assistant is not answering: `python -m app.database.assistant_check`.
 
 ## Documentation
 - `documentation/deployment.md`: put it online

@@ -58,6 +58,9 @@ Then add these environment variables:
 
 Deploy. When it is live, open `https://YOUR-API-NAME.onrender.com/api/health`. You should see `{"status":"ok"}`. If Render asks for a card even for the Free type, stop and use a different backend host; do not add a paid plan by accident.
 
+### What the first start loads
+On its first start the backend loads the verified directory (21 organisations, 69 contacts) and 27 verified articles from `backend/content/verified_content.json`, marked verified and published. It does this **once**: later restarts and redeploys never overwrite edits made in the admin panel. The verification records name the source documents (directory of 28 November 2026, legal section of 30 November 2026), not a person. Have your reviewer re-verify any item in the admin panel to put their own name and date on it.
+
 ## 4. Website on Vercel
 1. In `frontend/vercel.json`, replace `YOUR-API-NAME.onrender.com` with your Render address (no `https://`). Commit and push.
 2. On vercel.com choose **Add New**, then **Project**, import the repository, set **Root Directory** to `frontend`, framework **Vite**, and deploy. No environment variables.

@@ -13,6 +13,7 @@ export default function OrgCard({ org }) {
       {org.category && <p className="mt-1 inline-block rounded-full bg-sage px-3 text-sm font-bold text-forest">{org.category.name}</p>}
       {unreviewed && <p className="mt-2 rounded-lg bg-[#FAEEDA] px-2 py-1 text-sm font-bold text-[#633806]">Unreviewed draft: check before relying on it</p>}
       {org.description && <p className="mt-2 text-base">{org.description}</p>}
+      {org.services && <p className="mt-2 rounded-lg bg-sage p-2 text-base"><strong>Good to know:</strong> {org.services}</p>}
       <dl className="mt-3 space-y-1 text-base">
         <div><dt className="inline font-bold">Address: </dt><dd className="inline">{org.address ?? NV}</dd></div>
         <div><dt className="inline font-bold">Hours: </dt><dd className="inline">{org.hours ?? NV}</dd></div>

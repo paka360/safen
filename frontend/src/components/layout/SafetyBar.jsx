@@ -8,7 +8,8 @@ export default function SafetyBar() {
   useEffect(() => {
     // Only a checked number is ever shown here.
     getOrganisations('', '').then((r) => {
-      const c = r.data.flatMap((o) => o.contacts).find((x) => x.type !== 'email' && x.is_emergency)
+      const all = r.data.flatMap((o) => o.contacts).filter((x) => x.type !== 'email' && x.is_emergency)
+      const c = ['112', '191'].map((n) => all.find((x) => x.value === n)).find(Boolean) ?? all[0]
       if (c) setLine(c)
     }).catch(() => {})
   }, [])

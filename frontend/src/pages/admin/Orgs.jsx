@@ -20,7 +20,7 @@ function Form({ initial, cats, onSave, onCancel }) {
     <form onSubmit={save} className="space-y-3 rounded-2xl bg-white p-5">
       <h2 className="text-2xl">{initial.id ? 'Edit organisation' : 'New organisation'}</h2>
       <p className="text-base">Saving removes verification. A reviewer must verify the details again.</p>
-      {[['name', 'Name'], ['description', 'Description'], ['services', 'Services'], ['address', 'Address'], ['region', 'Region'], ['website', 'Website (https://…)'], ['hours', 'Hours']].map(([k, label]) => (
+      {[['name', 'Name'], ['description', 'Description'], ['services', 'Good to know (shown on the card)'], ['address', 'Address'], ['region', 'Region'], ['website', 'Website (https://…)'], ['hours', 'Hours']].map(([k, label]) => (
         <label key={k} className="block text-base font-bold">{label}<input className={inp} value={f[k] ?? ''} onChange={set(k)} required={k === 'name'} /></label>))}
       <label className="block text-base font-bold">Type of help
         <select className={inp} value={f.category_slug} onChange={set('category_slug')}><option value="">None</option>{cats.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}</select></label>
