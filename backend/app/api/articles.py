@@ -17,7 +17,7 @@ def _brief(a: Article) -> dict:
 @router.get("/articles")
 def articles(kind: str | None = Query(None, pattern="^(legal|health|safety|guide)$"),
              q: str | None = Query(None, max_length=100), db: Session = Depends(get_db)):
-    stmt = select(Article).order_by(Article.title)
+    stmt = select(Article).order_by(Article.sort_order, Article.title)
     if not (settings.show_unreviewed or settings.preview_as_reviewed):  # dev flag also shows drafts
         stmt = stmt.where(Article.status == "published")
     if kind:

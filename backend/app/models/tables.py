@@ -92,6 +92,7 @@ class Article(TimestampMixin, Base):
     summary: Mapped[str | None] = mapped_column(Text)
     body: Mapped[str | None] = mapped_column(Text)  # markdown
     status: Mapped[str] = mapped_column(String(20), default="draft", server_default="draft")
+    sort_order: Mapped[int] = mapped_column(Integer, default=100, server_default="100")
     last_reviewed_at: Mapped[date | None] = mapped_column(Date)
     reviewed_by: Mapped[str | None] = mapped_column(String(200))
     search_vector = mapped_column(TSVECTOR, fts(

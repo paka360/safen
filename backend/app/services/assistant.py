@@ -32,7 +32,12 @@ Rules you must follow:
 def verified_emergency_numbers(db: Session) -> list[dict]:
     rows = db.execute(select(Contact, Organisation).join(Organisation).where(
         or_(Contact.review_status == "verified", settings.preview_as_reviewed), Contact.is_emergency.is_(True), Contact.type.in_(["phone", "hotline"]))).all()
-    return [{"value": c.value, "label": c.label or o.name} for c, o in rows]
+    seen, out = set(), []
+    for c, o in rows:  # 112 and 191 are listed under several organisations: show each once
+        if c.value not in seen:
+            seen.add(c.value)
+            out.append({"value": c.value, "label": c.label or o.name})
+    return out
 
 
 def emergency_block(db: Session, text: str) -> dict | None:
