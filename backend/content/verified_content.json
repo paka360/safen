@@ -1,973 +1,974 @@
 {
- "version": "verified-workbook-2026-11-30",
- "orgs_verified_at": "2026-11-28",
- "articles_reviewed_at": "2026-11-30",
- "verified_by_orgs": "Verified source directory (28 Nov 2026)",
- "verified_by_articles": "Verified source legal section (30 Nov 2026)",
- "categories": [
-  {
-   "slug": "emergency-and-police",
-   "name": "Emergency and police",
-   "icon": "shield"
-  },
-  {
-   "slug": "health-care",
-   "name": "Health care",
-   "icon": "heart-pulse"
-  },
-  {
-   "slug": "legal-help",
-   "name": "Legal help",
-   "icon": "scale"
-  },
-  {
-   "slug": "shelter-and-survivor-support",
-   "name": "Shelter and survivor support",
-   "icon": "home"
-  },
-  {
-   "slug": "government-and-social-welfare",
-   "name": "Government and social welfare",
-   "icon": "landmark"
-  },
-  {
-   "slug": "online-safety",
-   "name": "Online safety",
-   "icon": "shield-check"
-  }
- ],
- "organisations": [
-  {
-   "id": "ORG-01",
-   "slug": "ghana-police-service",
-   "name": "Ghana Police Service",
-   "category": "emergency-and-police",
-   "description": "Police service. Takes reports of crimes, investigates them and arrests suspected offenders. You can report at any police station, day or night. DOVVSU, the Anti-Human Trafficking Unit and the Cyber Crime Unit are part of the Police.",
-   "services": "At any police station you can ask to be referred to DOVVSU if it involves domestic violence, sexual abuse, child abuse or gender-based violence.",
-   "address": "Headquarters: Ring Road East, Cantonments, Accra",
-   "website": "https://police.gov.gh/",
-   "hours": "Emergency assistance: 24 hours, 7 days a week",
-   "contacts": [
+  "version": "verified-workbook-2026-11-30",
+  "orgs_verified_at": "2026-11-28",
+  "articles_reviewed_at": "2026-11-30",
+  "verified_by_orgs": "Verified source directory (28 Nov 2026)",
+  "verified_by_articles": "Verified source legal section (30 Nov 2026)",
+  "categories": [
     {
-     "type": "phone",
-     "value": "112",
-     "label": "General emergency line, 24/7",
-     "is_emergency": true
+      "slug": "emergency-and-police",
+      "name": "Emergency and police",
+      "icon": "shield"
     },
     {
-     "type": "phone",
-     "value": "191",
-     "label": "Police emergency line (all networks), 24/7",
-     "is_emergency": true
+      "slug": "health-care",
+      "name": "Health care",
+      "icon": "heart-pulse"
     },
     {
-     "type": "phone",
-     "value": "18555",
-     "label": "Police emergency line (MTN and Vodafone), 24/7",
-     "is_emergency": true
+      "slug": "legal-help",
+      "name": "Legal help",
+      "icon": "scale"
     },
     {
-     "type": "phone",
-     "value": "030 277 3906",
-     "label": "Headquarters office",
-     "is_emergency": false
+      "slug": "shelter-and-survivor-support",
+      "name": "Shelter and survivor support",
+      "icon": "home"
     },
     {
-     "type": "phone",
-     "value": "030 278 7373",
-     "label": "Headquarters office",
-     "is_emergency": false
+      "slug": "government-and-social-welfare",
+      "name": "Government and social welfare",
+      "icon": "landmark"
     },
     {
-     "type": "phone",
-     "value": "030 277 7428",
-     "label": "Headquarters office",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "hq.pro@police.gov.gh",
-     "label": null,
-     "is_emergency": false
+      "slug": "online-safety",
+      "name": "Online safety",
+      "icon": "shield-check"
     }
-   ]
-  },
-  {
-   "id": "ORG-02",
-   "slug": "dovvsu",
-   "name": "Domestic Violence and Victim Support Unit (DOVVSU)",
-   "category": "emergency-and-police",
-   "description": "Police unit. A special unit of the Police for domestic violence, gender-based violence, child abuse and cases involving vulnerable people. It takes your statement, investigates, and refers you for medical care, counselling and social welfare help. Its services are free.",
-   "services": "Another person can report for you, especially if you are a child or cannot report yourself. Ask for your complaint to be formally recorded and for information on how to follow up.",
-   "address": "Any DOVVSU office or police station",
-   "website": "https://police.gov.gh/en/index.php/domestic-violence-victims-support-unit-dovvsu/",
-   "hours": "Police emergency lines: 24 hours. DOVVSU helpline hours: not stated",
-   "contacts": [
+  ],
+  "organisations": [
     {
-     "type": "phone",
-     "value": "191",
-     "label": "Urgent police assistance (all networks), 24/7",
-     "is_emergency": true
+      "id": "ORG-01",
+      "slug": "ghana-police-service",
+      "name": "Ghana Police Service",
+      "category": "emergency-and-police",
+      "description": "Police service. Takes reports of crimes, investigates them and arrests suspected offenders. You can report at any police station, day or night. DOVVSU, the Anti-Human Trafficking Unit and the Cyber Crime Unit are part of the Police.",
+      "services": "At any police station you can ask to be referred to DOVVSU if it involves domestic violence, sexual abuse, child abuse or gender-based violence.",
+      "address": "Headquarters: Ring Road East, Cantonments, Accra",
+      "website": "https://police.gov.gh/",
+      "hours": "Emergency assistance: 24 hours, 7 days a week",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "112",
+          "label": "General emergency line, 24/7",
+          "is_emergency": true
+        },
+        {
+          "type": "phone",
+          "value": "191",
+          "label": "Police emergency line (all networks), 24/7",
+          "is_emergency": true
+        },
+        {
+          "type": "phone",
+          "value": "18555",
+          "label": "Police emergency line (MTN and Vodafone), 24/7",
+          "is_emergency": true
+        },
+        {
+          "type": "phone",
+          "value": "030 277 3906",
+          "label": "Headquarters office",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "030 278 7373",
+          "label": "Headquarters office",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "030 277 7428",
+          "label": "Headquarters office",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "hq.pro@police.gov.gh",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
     },
     {
-     "type": "phone",
-     "value": "18555",
-     "label": "Urgent police assistance (MTN and Vodafone), 24/7",
-     "is_emergency": true
+      "id": "ORG-02",
+      "slug": "dovvsu",
+      "name": "Domestic Violence and Victim Support Unit (DOVVSU)",
+      "category": "emergency-and-police",
+      "description": "Police unit. A special unit of the Police for domestic violence, gender-based violence, child abuse and cases involving vulnerable people. It takes your statement, investigates, and refers you for medical care, counselling and social welfare help. Its services are free.",
+      "services": "Another person can report for you, especially if you are a child or cannot report yourself. Ask for your complaint to be formally recorded and for information on how to follow up.",
+      "address": "Any DOVVSU office or police station",
+      "website": "https://police.gov.gh/en/index.php/domestic-violence-victims-support-unit-dovvsu/",
+      "hours": "Police emergency lines: 24 hours. DOVVSU helpline hours: not stated",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "191",
+          "label": "Urgent police assistance (all networks), 24/7",
+          "is_emergency": true
+        },
+        {
+          "type": "phone",
+          "value": "18555",
+          "label": "Urgent police assistance (MTN and Vodafone), 24/7",
+          "is_emergency": true
+        },
+        {
+          "type": "phone",
+          "value": "112",
+          "label": "General emergency line, 24/7",
+          "is_emergency": true
+        },
+        {
+          "type": "phone",
+          "value": "055 100 0900",
+          "label": "DOVVSU helpline",
+          "is_emergency": false
+        }
+      ]
     },
     {
-     "type": "phone",
-     "value": "112",
-     "label": "General emergency line, 24/7",
-     "is_emergency": true
+      "id": "ORG-03",
+      "slug": "national-ambulance-service",
+      "name": "National Ambulance Service",
+      "category": "emergency-and-police",
+      "description": "Emergency medical service. Emergency medical response and care on the way to hospital, including for serious injuries from violence or sexual assault. It treats and transports you. It does not investigate crimes.",
+      "services": "When you call, give your location, what has happened and a number where they can reach you.",
+      "address": "Head office: Atta Mills High Street, Accra Central, Ghana. Postal: P.O. Box MB 443, Ministries, Accra",
+      "website": "https://nas.gov.gh/contact.php",
+      "hours": "Emergency response: 24 hours, 7 days a week. Office: Monday to Friday, 8:00 a.m. to 5:00 p.m.",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "112",
+          "label": "Ambulance and general emergency, 24/7",
+          "is_emergency": true
+        },
+        {
+          "type": "phone",
+          "value": "193",
+          "label": "Ambulance emergency, 24/7",
+          "is_emergency": true
+        },
+        {
+          "type": "phone",
+          "value": "050 161 4877",
+          "label": "Office, Mon-Fri 8am-5pm",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "050 598 2870",
+          "label": "Office, Mon-Fri 8am-5pm",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "info@nas.gov.gh",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
     },
     {
-     "type": "phone",
-     "value": "055 100 0900",
-     "label": "DOVVSU helpline",
-     "is_emergency": false
+      "id": "ORG-04",
+      "slug": "police-anti-human-trafficking-unit",
+      "name": "Police Anti-Human Trafficking Unit (AHTU)",
+      "category": "emergency-and-police",
+      "description": "Police unit. Investigates trafficking. Set up on 11 March 2008 under the Criminal Investigations Department. It is a Police unit, not a separate body.",
+      "services": "Tell the Police straight away if someone is being held, transported or exploited.",
+      "address": "Report at the nearest police station and ask for the unit",
+      "website": "https://police.gov.gh/",
+      "hours": "Police emergency reporting: 24 hours, 7 days a week",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "191",
+          "label": "Police emergency line, 24/7",
+          "is_emergency": true
+        },
+        {
+          "type": "phone",
+          "value": "18555",
+          "label": "Police emergency line, 24/7",
+          "is_emergency": true
+        },
+        {
+          "type": "phone",
+          "value": "112",
+          "label": "General emergency line, 24/7",
+          "is_emergency": true
+        }
+      ]
+    },
+    {
+      "id": "ORG-05",
+      "slug": "ghana-health-service",
+      "name": "Ghana Health Service (hospitals and clinics)",
+      "category": "health-care",
+      "description": "Public health service. Runs public hospitals, health centres and clinics. Can treat injuries, check for pregnancy and infections, give sexual and reproductive health care and emotional support, and refer you to specialists.",
+      "services": "You can get urgent treatment without first making a police report. For an ambulance call 112 or 193.",
+      "address": "For care: your nearest hospital or health facility. Head office: Dodoo Lane, Osu, Accra. Postal: PMB, Ministries, Accra",
+      "website": "https://ghs.gov.gh/reach-us/",
+      "hours": "Head office: Monday to Friday, 8:00 a.m. to 5:00 p.m.",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "030 398 2351",
+          "label": "Head office (administrative enquiries only), Mon-Fri 8am-5pm",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "info@ghs.gov.gh",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-06",
+      "slug": "legal-aid-commission",
+      "name": "Legal Aid Commission",
+      "category": "legal-help",
+      "description": "Statutory commission. Gives free legal advice, representation and help with court to people who qualify. Can help with protection orders, family matters and reporting.",
+      "services": "You, or someone on your behalf, can apply. The Commission may ask about your circumstances.",
+      "address": "Former Prosecution Division Building, Office of the Attorney-General and Ministry of Justice, Ministry of Lands and Natural Resources area, Starlets 91 Road, Accra. Regional offices: see website",
+      "website": "https://www.lac.gov.gh/",
+      "hours": "Monday to Friday, 8:00 a.m. to 4:00 p.m.",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "030 297 5749",
+          "label": "Head office, Mon-Fri 8am-4pm",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "030 297 5758",
+          "label": "Head office, Mon-Fri 8am-4pm",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "info@lac.gov.gh",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-07",
+      "slug": "fida-ghana",
+      "name": "FIDA-Ghana (International Federation of Women Lawyers)",
+      "category": "legal-help",
+      "description": "Non-profit (NGO). Women lawyers who give free or low-cost legal help (depending on the service) to women, children and vulnerable people: domestic violence, discrimination, child rights, inheritance and custody.",
+      "services": "Email, use the contact form on the website, or visit the office. Explain the problem and what help you need. FIDA-Ghana is not a government body.",
+      "address": "Madina Estates, Accra",
+      "website": "https://www.fida.org.gh/",
+      "hours": "Monday to Thursday, 8:30 a.m. to 3:00 p.m.",
+      "contacts": [
+        {
+          "type": "email",
+          "value": "info@fida.org.gh",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-08",
+      "slug": "chraj",
+      "name": "Commission on Human Rights and Administrative Justice (CHRAJ)",
+      "category": "legal-help",
+      "description": "Statutory commission. Looks into human-rights violations, discrimination, and unfair treatment or misconduct by public bodies and officials. Not an emergency service. For crimes such as assault or rape, go to the police.",
+      "services": "Free. Complain in any language, in person, by phone, email, post or fax. Complain as soon as you can, generally within 12 months.",
+      "address": "Head office: Old Parliament House, High Street, Accra. Postal: P.O. Box AC 489, Accra. Regional offices across Ghana: see website",
+      "website": "https://chraj.gov.gh/",
+      "hours": "Monday to Friday, 8:00 a.m. to 6:00 p.m.",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "0800 330 330",
+          "label": "Toll-free, Mon-Fri 8am-6pm",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "030 266 2150",
+          "label": "Head office, Mon-Fri 8am-6pm",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "info@chraj.gov.gh",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-09",
+      "slug": "ark-foundation-ghana",
+      "name": "The Ark Foundation",
+      "category": "shelter-and-survivor-support",
+      "description": "Non-profit (NGO). Supports women and children affected by abuse, with safe shelter and crisis support. Associated with opening Ghana's first domestic-violence shelter in 1999.",
+      "services": "Call and explain what is making you unsafe and what help you need. You can ask about shelter, crisis support and referrals.",
+      "address": "Not listed",
+      "website": "https://www.arkfoundationghana.org/",
+      "hours": "Crisis hotline: 24 hours, 7 days a week",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "024 377 7773",
+          "label": "Crisis hotline, 24/7",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "info@arkfoundationghana.org",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-10",
+      "slug": "orange-support-centre",
+      "name": "Orange Support Centre",
+      "category": "shelter-and-survivor-support",
+      "description": "Ministry service (helpline). Professional support for people affected by domestic abuse: emotional support, legal help, referrals to emergency shelters, and information on sexual and gender-based violence and sexual and reproductive health rights. Part of the Ministry of Gender, Children and Social Protection.",
+      "services": "Call, explain the abuse or safety concern, and ask for emotional support, legal help or a shelter referral. Criminal complaints go to the Police.",
+      "address": "Not listed",
+      "website": "https://www.mogcsp.gov.gh/",
+      "hours": "Not stated",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "0800 111 222",
+          "label": "Toll-free helpline",
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-11",
+      "slug": "helpline-of-hope",
+      "name": "Helpline of Hope",
+      "category": "government-and-social-welfare",
+      "description": "Ministry service (helpline). One place to report and follow up concerns about child abuse, trafficking, sexual harassment and other problems affecting vulnerable people. Part of the Ministry of Gender, Children and Social Protection.",
+      "services": "Reports are passed to the right programmes and organisations. For an immediate threat or suspected crime, contact the Police too.",
+      "address": "Online case management: https://ucms.mogcsp.gov.gh/",
+      "website": "https://ucms.mogcsp.gov.gh/",
+      "hours": "Not stated",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "0800 800 800",
+          "label": "Toll-free helpline",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "0800 900 900",
+          "label": "Toll-free helpline",
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-12",
+      "slug": "department-of-social-development",
+      "name": "Department of Social Development (formerly Social Welfare)",
+      "category": "government-and-social-welfare",
+      "description": "Government department. Helps with child abuse, neglect, abandonment, trafficking and family welfare. Can investigate child-abuse reports and arrange a place of safety for a child.",
+      "services": "The law asks anyone who knows a child is being abused to report it here.",
+      "address": "The Social Welfare and Community Development office at your Metropolitan, Municipal or District Assembly",
+      "website": null,
+      "hours": "Not stated",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "0800 800 800",
+          "label": "Toll-free helpline (via Helpline of Hope)",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "0800 900 900",
+          "label": "Toll-free helpline (via Helpline of Hope)",
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-13",
+      "slug": "mogcsp",
+      "name": "Ministry of Gender, Children and Social Protection (MoGCSP)",
+      "category": "government-and-social-welfare",
+      "description": "Government ministry. The Government's ministry for women, children and social protection. Runs the Domestic Violence Secretariat, the Human Trafficking Secretariat and the Helpline of Hope, and can refer you to shelter, psychosocial support and social-protection services.",
+      "services": "To report a crime, contact the Police or DOVVSU.",
+      "address": "P.O. Box MBO 186, Ministries, Accra, Ghana",
+      "website": "https://www.mogcsp.gov.gh/",
+      "hours": "Not stated",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "030 268 8181",
+          "label": "Ministry office",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "030 268 8187",
+          "label": "Ministry office",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "030 268 8184",
+          "label": "Ministry office",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "info@mogcsp.gov.gh",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-14",
+      "slug": "human-trafficking-secretariat",
+      "name": "Human Trafficking Secretariat",
+      "category": "government-and-social-welfare",
+      "description": "Government secretariat (MoGCSP). Coordinates the national response to trafficking: prevention, protecting victims and reporting. Covers trafficking for sexual exploitation, forced labour, domestic servitude and forced marriage.",
+      "services": "Report suspected trafficking to the Helpline of Hope, the Ministry or the Police. Say where the person is, what is happening, and whether they are in immediate danger.",
+      "address": "Through the Ministry (see ORG-13)",
+      "website": "https://www.mogcsp.gov.gh/",
+      "hours": "Not stated",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "030 268 8181",
+          "label": "Ministry office",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "030 268 8187",
+          "label": "Ministry office",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "030 268 8184",
+          "label": "Ministry office",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "0800 800 800",
+          "label": "Helpline of Hope (toll-free)",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "0800 900 900",
+          "label": "Helpline of Hope (toll-free)",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "info@mogcsp.gov.gh",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-15",
+      "slug": "cyber-security-authority",
+      "name": "Cyber Security Authority (CSA)",
+      "category": "online-safety",
+      "description": "Statutory authority. Takes reports of online abuse: cyberstalking, online harassment, sextortion, threats to publish intimate pictures, cyberbullying and other online harm. Its response team is called CERT-GH.",
+      "services": "Where it is safe, keep screenshots, account names, links, dates and threatening messages. You can also report to the Police. Report: https://www.csa.gov.gh/report",
+      "address": "3rd Floor, NCA Tower, 6 Airport By-pass Road, Accra",
+      "website": "https://www.csa.gov.gh/",
+      "hours": "Incident reporting: 24 hours, 7 days a week",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "292",
+          "label": "Call or text reporting line, 24/7",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "050 160 3111",
+          "label": "WhatsApp reporting, 24/7",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "030 397 2530",
+          "label": "Office",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "030 397 2531",
+          "label": "Office",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "report@csa.gov.gh",
+          "label": "Reports",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "info@csa.gov.gh",
+          "label": "General",
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-16",
+      "slug": "police-cyber-crime-unit",
+      "name": "Police Cyber Crime Unit",
+      "category": "online-safety",
+      "description": "Police unit. The Police unit that investigates crimes committed online or with digital devices, including online child exploitation, offences against women and children online, cyber fraud and threats.",
+      "services": "Ask the station to refer you to the Cyber Crime Unit. Do not delete or change messages, links, usernames or dates. If you are in danger, do not wait to complete an online report.",
+      "address": "Criminal Investigations Department Headquarters, Accra (walk in), or any police station. Digital address: GH-GA-017-5088",
+      "website": "https://police.gov.gh/en/index.php/cyber-crime/",
+      "hours": "Not stated. Police emergency lines: 24 hours",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "191",
+          "label": "Police emergency line, 24/7",
+          "is_emergency": true
+        },
+        {
+          "type": "phone",
+          "value": "18555",
+          "label": "Police emergency line, 24/7",
+          "is_emergency": true
+        }
+      ]
+    },
+    {
+      "id": "ORG-17",
+      "slug": "ghana-internet-safety-foundation",
+      "name": "Ghana Internet Safety Foundation (CyberClinic)",
+      "category": "online-safety",
+      "description": "Non-profit (NGO). Confidential guidance and referrals for cyberbullying, online harassment, stalking, impersonation, sextortion, image-based abuse and online child exploitation. Its ShieldHER programme supports young women affected by online abuse.",
+      "services": "A guidance and referral service, not an emergency service. An immediate reply is not guaranteed. If you are in danger, call the Police. Get help: https://gisfoundation.com/services/get-help/",
+      "address": "Accra: Darko Farms HQ, Nyaniba Estate, Osu, Accra. Head office: YMCA Building, adjacent to the Passport Office, Adum, Kumasi",
+      "website": "https://gisfoundation.com/",
+      "hours": "Not stated",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "267",
+          "label": "CyberClinic Helpline",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "info@gisfoundation.com",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-18",
+      "slug": "data-protection-commission",
+      "name": "Data Protection Commission (DPC)",
+      "category": "online-safety",
+      "description": "Statutory regulator. Handles complaints when your personal information, such as your picture or contact details, has been collected, shared or exposed unlawfully. It does not investigate threats, blackmail or sexual offences.",
+      "services": "Describe what happened and keep messages and screenshots. If it also involves threats, blackmail or stalking, report to the Police or Cyber Security Authority too.",
+      "address": "Former Information Services Department (third floor), opposite the Accra City Campus of the University of Ghana, Accra. Digital address: GA-076-8230",
+      "website": "https://dataprotection.org.gh/",
+      "hours": "Monday to Friday, 9:00 a.m. to 5:00 p.m.",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "+233 25 630 1533",
+          "label": "Main line, Mon-Fri 9am-5pm",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "025 630 2031",
+          "label": "Compliance line, Mon-Fri 9am-5pm",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "050 617 7975",
+          "label": "WhatsApp",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "info@dataprotection.org.gh",
+          "label": null,
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "support@dataprotection.org.gh",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-19",
+      "slug": "national-communications-authority",
+      "name": "National Communications Authority (NCA)",
+      "category": "online-safety",
+      "description": "Statutory regulator. Handles complaints about phone and communications companies, including unwanted promotional messages. It does not investigate harassment or abuse.",
+      "services": "Complain to your phone company first and keep the reference number. If it is not resolved, go to the NCA. For threats, harassment or sextortion, go to the Police or Cyber Security Authority. Complaints portal: https://complaints.nca.org.gh/",
+      "address": "No. 6 Airport City, Accra, Ghana",
+      "website": "https://nca.org.gh/",
+      "hours": "Not stated",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "0800 303 030",
+          "label": "Consumer complaints (toll-free)",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "030 701 1419",
+          "label": "Complaints hotline",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "complaints@nca.org.gh",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-20",
+      "slug": "child-online-africa",
+      "name": "Child Online Africa",
+      "category": "online-safety",
+      "description": "Non-profit (NGO). Child-focused organisation doing research, resources and advocacy for children's safety online. Not a reporting service or emergency line.",
+      "services": "Contact by phone, email or the website form to ask about its resources, research and campaigns. Contact: https://www.childonlineafrica.org/contact-us",
+      "address": "Accra Sports Stadium, Accra",
+      "website": "https://childonlineafrica.org/",
+      "hours": "Not stated",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "+233 57 100 0001",
+          "label": "Main line",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "info@childonlineafrica.org",
+          "label": null,
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "childonlineafrica@gmail.com",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
+    },
+    {
+      "id": "ORG-21",
+      "slug": "media-foundation-for-west-africa",
+      "name": "Media Foundation for West Africa (MFWA)",
+      "category": "online-safety",
+      "description": "Non-profit (NGO). Regional organisation that defends digital rights and speaks out against online violence against women, including women journalists and women in public life. Not an emergency line or a case-reporting service.",
+      "services": "Report crimes to the Police or the Cyber Security Authority. Contact: https://mfwa.org/contact-us/",
+      "address": "FA 678 Aar-Baakor Street, Ogbojo, Adentan Municipality, Accra, Ghana",
+      "website": "https://mfwa.org/",
+      "hours": "Not stated",
+      "contacts": [
+        {
+          "type": "phone",
+          "value": "+233 302 555 327",
+          "label": "Main line",
+          "is_emergency": false
+        },
+        {
+          "type": "phone",
+          "value": "+233 302 955 213",
+          "label": "Main line",
+          "is_emergency": false
+        },
+        {
+          "type": "email",
+          "value": "info@mfwa.org",
+          "label": null,
+          "is_emergency": false
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "ORG-03",
-   "slug": "national-ambulance-service",
-   "name": "National Ambulance Service",
-   "category": "emergency-and-police",
-   "description": "Emergency medical service. Emergency medical response and care on the way to hospital, including for serious injuries from violence or sexual assault. It treats and transports you. It does not investigate crimes.",
-   "services": "When you call, give your location, what has happened and a number where they can reach you.",
-   "address": "Head office: Atta Mills High Street, Accra Central, Ghana. Postal: P.O. Box MB 443, Ministries, Accra",
-   "website": "https://nas.gov.gh/contact.php",
-   "hours": "Emergency response: 24 hours, 7 days a week. Office: Monday to Friday, 8:00 a.m. to 5:00 p.m.",
-   "contacts": [
+  ],
+  "articles": [
     {
-     "type": "phone",
-     "value": "112",
-     "label": "Ambulance and general emergency, 24/7",
-     "is_emergency": true
+      "id": "ART-01",
+      "kind": "legal",
+      "category": "start",
+      "title": "It is not your fault",
+      "summary": "Whatever has happened, it is not your fault.",
+      "body": "Whatever has happened, it is not your fault.\n\nYou are not to blame because you trusted someone, accepted a gift, sent a message or a photo, were in a relationship with them, waited before telling anyone, or did not fight back.\n\nYou do not need to report to anyone, or share your name, to read this page.",
+      "sort_order": 10
     },
     {
-     "type": "phone",
-     "value": "193",
-     "label": "Ambulance emergency, 24/7",
-     "is_emergency": true
+      "id": "ART-02",
+      "kind": "legal",
+      "category": "start",
+      "title": "You do not need to know the law to report",
+      "summary": "Say what happened, when and where it happened, who was involved if you know, whether you are in danger, and what help you need. You can report even if time has passed.",
+      "body": "Say what happened, when and where it happened, who was involved if you know, whether you are in danger, and what help you need. You can report even if time has passed.\n\nIf the first person you tell dismisses you, go to another place. Write down when and where you reported, and any reference number you were given.",
+      "sort_order": 20
     },
     {
-     "type": "phone",
-     "value": "050 161 4877",
-     "label": "Office, Mon-Fri 8am-5pm",
-     "is_emergency": false
+      "id": "ART-03",
+      "kind": "legal",
+      "category": "start",
+      "title": "What the ages mean",
+      "summary": "A child is anyone under 18. Under 16, sex with you is a crime even if you seemed to agree.",
+      "body": "A child is anyone under 18.\n\nIf you are under 16, it is a crime for anyone to have sex with you. It does not matter if you seemed to agree. The law says a child under 16 cannot give consent. The law calls this defilement.\n\nIf you are 16 or 17, you are still a child. The child-protection laws still protect you. The rape law also applies to you.\n\n**Source:** Children's Act; Cybersecurity Act; Criminal Offences Act",
+      "sort_order": 30
     },
     {
-     "type": "phone",
-     "value": "050 598 2870",
-     "label": "Office, Mon-Fri 8am-5pm",
-     "is_emergency": false
+      "id": "ART-04",
+      "kind": "legal",
+      "category": "law",
+      "title": "Protection from online harm",
+      "summary": "This law protects you from online grooming, blackmail with private images, and private images being shared without your consent.",
+      "body": "**Status:** In force\n\nThis law protects you from harm online.\n\nIt is a crime to take, share, post, stream or keep a sexual image of a child. This includes photos, videos, drawings, writing and audio. If you have one, do not forward or download it to prove what happened. Keep the username, links, messages and dates. Ask the police or the Cyber Security Authority how to handle the image safely.\n\nIt is a crime to use a phone, computer or online service to lure a child into sex. This is called grooming. Trying to do it is also a crime. So is letting it happen on an online service you run.\n\nIt is also a crime to collect or share a child's personal details so that someone can meet her for sex. This is not a rule against every unwanted message.\n\nIf someone threatens to share your private picture to get money, force sex or scare you, that is blackmail. It is called sextortion, and it is a crime. You do not have to pay. Keep the evidence and call or text 292, or tell the police.\n\nIt is a crime to share someone's private picture without her consent in order to cause her serious distress. Threatening to share one is also a crime. If you sent someone a private picture, that never gives them or anyone else the right to share it.\n\nA court can order harmful content, or phone numbers used to harm people, to be blocked or taken down. This needs a court order, so it is not instant.\n\n**Source:** Cybersecurity Act, 2020 (Act 1038)",
+      "sort_order": 40
     },
     {
-     "type": "email",
-     "value": "info@nas.gov.gh",
-     "label": null,
-     "is_emergency": false
+      "id": "ART-05",
+      "kind": "legal",
+      "category": "law",
+      "title": "Cyberbullying: a proposed law, not yet in force",
+      "summary": "A proposed law on cyberbullying and online harassment. It is not in force yet.",
+      "body": "**Status:** Proposed (not in force)\n\nLawmakers have drafted a Cybersecurity (Amendment) Bill, 2025. It would add rules against cyberbullying and online harassment. That includes bullying, threatening or lewd messages, being contacted again and again, fake profiles and tracking.\n\nIt is only a proposal. It is not law yet.\n\nGrooming, blackmail with private images and sharing private images without consent are already crimes. You can report them now.\n\n**Source:** Cybersecurity (Amendment) Bill, 2025 (draft)",
+      "sort_order": 50
+    },
+    {
+      "id": "ART-06",
+      "kind": "legal",
+      "category": "law",
+      "title": "Your personal information",
+      "summary": "This law protects your personal information. It set up the Data Protection Commission.",
+      "body": "**Status:** In force\n\nThis law protects your personal information. It set up the Data Protection Commission.\n\nAnyone who handles your information must use it lawfully and for a clear purpose. They must keep it accurate, keep it safe and be open about how they use it.\n\nOrganisations that handle personal data must register with the Commission.\n\nYou have rights over your own information. If it is mishandled, you can complain to the Commission.\n\nBe careful about sharing your name, address, school, phone number, location, photos and health information with people or organisations you do not know.\n\n**Source:** Data Protection Act, 2012 (Act 843)",
+      "sort_order": 60
+    },
+    {
+      "id": "ART-07",
+      "kind": "legal",
+      "category": "law",
+      "title": "False and unlawfully shared communications",
+      "summary": "It is a crime to send a message you know is false if it puts someone's safety at risk.",
+      "body": "**Status:** In force\n\nIt is a crime to send a message you know is false or misleading if it is likely to harm a life-saving service or put someone's safety at risk. This is not a law against every insult or false statement online.\n\nIt is also a crime to share a communication on purpose when you know it was obtained unlawfully. It is a crime to use or share personal information against the law.\n\n**Source:** Electronic Communications Act, 2008 (Act 775)",
+      "sort_order": 70
+    },
+    {
+      "id": "ART-08",
+      "kind": "legal",
+      "category": "law",
+      "title": "Violence and sexual offences",
+      "summary": "This is Ghana's main law on violence and sexual crimes. You do not need to know which crime it is before you report.",
+      "body": "**Status:** In force\n\nThis is Ghana's main law on violence and sexual crimes. You do not need to know which crime it is before you report.\n\nRape: it is a crime to have sex with a girl or woman aged 16 or over without her consent. As the law is written now, it covers penetration of the vagina by the penis. Other sexual violence is still a crime.\n\nDefilement: it is a crime to have sex with a child under 16, even if she seemed to agree.\n\nIndecent assault: it is a crime to touch someone sexually by force or without her consent, or to violate her body in a sexual way that is not rape.\n\nIt is a crime to let a child be defiled in your home. It is a crime to push or encourage a child under 16 into sex or prostitution. It is a crime to take away a child under 18.\n\nIt is a crime to threaten to hurt or kill someone. Using force against someone without a lawful reason is assault, and it is a crime.\n\nFemale genital mutilation (FGM): it is a crime to cut any part of a girl's or woman's genitals. It is also a crime to take someone to a place for FGM, to agree to her being taken, or to agree to have it done.\n\nForcing someone to marry against her will is a crime.\n\n**Source:** Criminal Offences Act, 1960 (Act 29)",
+      "sort_order": 80
+    },
+    {
+      "id": "ART-09",
+      "kind": "legal",
+      "category": "law",
+      "title": "Violence in the home",
+      "summary": "This law protects you from abuse at home. You can report to the police and ask a court for a protection order.",
+      "body": "**Status:** In force\n\nThis law protects you from abuse at home.\n\nWho it covers: your husband or wife, a partner or ex-partner, someone who lives or lived with you as if married, someone you are or were engaged to or dating, the other parent of your child, family members, people who share your home, and a house help in your household. It does not cover strangers or people you only know online. For those, see the laws on violence and on online harm.\n\nWhat counts as abuse: hitting or hurting you, sexual abuse, controlling your money, insults, threats and emotional abuse, harassment, and anything that harms your safety, health, privacy or dignity. Sexual abuse includes sex with you by someone who knows they have HIV or another infection and does not tell you. One act can be domestic violence. So can a pattern of small acts.\n\nIt is a crime. The person cannot say you agreed to it. The court can also order the person to pay you compensation.\n\nHarassment includes unwanted sexual contact, repeated sexual advances, following you, watching or waiting near your home, work or school, and repeated calls or messages.\n\nHow to report: you, or anyone who knows, can report to the police. A family member can report for you if you cannot. Someone can report for a child. A social worker, probation officer or health worker must report when it is in your interest. You can report at the police station where the other person lives, where you live, where it happened, or where you are staying for now. The police must respond when someone asks for help, even if that person is not the one being hurt.\n\nWhat the police must do: take your statement and write down your complaint. If you ask, give you a copy in a language you understand. Help you get medical treatment. Help you reach a safe place. Protect you while you collect your things. Help you keep evidence. Tell you your rights and the services you can use.\n\nThe police can arrest someone for domestic violence, with or without a warrant. Another person can also arrest someone if it happens in front of them. They must hand the person to the police within a reasonable time.\n\nProtection order: you can ask a court for an order to keep the other person away from you. The first request can be made without the other person being told. It is heard in private, normally within 14 days. A first order can last up to three months. A final order can last up to 12 months and can be extended.\n\nAn order can tell the person not to hurt, threaten, follow or contact you, to keep 50 metres away, to stay out of your home if you do not share it, and not to damage, sell or hide your property. The court can also order the person to go to counselling, to move out and keep paying rent or maintenance, and to pay your medical costs. Breaking an order is a crime.\n\nYour home: the court can order the other person to leave the family home. A landlord cannot evict you only because your name is not on the lease, if the court has given you the use of the home.\n\nSettling out of court: if the case is not very serious and you ask for it, the court must send it to mediation and counselling. If the abuse happens again, the person is prosecuted.\n\nYour privacy: no one may publish a report of a protection-order case without the court's permission. Reports of criminal cases must protect your identity.\n\nA criminal charge does not stop you asking for a protection order. You can also take the person to court for damages.\n\nThe law also set up a Victims of Domestic Violence Support Fund for support, shelters and rescue.\n\n**Source:** Domestic Violence Act, 2007 (Act 732), with the Domestic Violence Regulations, 2016 (L.I. 2237)",
+      "sort_order": 90
+    },
+    {
+      "id": "ART-10",
+      "kind": "legal",
+      "category": "law",
+      "title": "Children's rights and protection",
+      "summary": "This law protects everyone under 18. It says who must act when a child is being harmed.",
+      "body": "**Status:** In force\n\nA child is anyone under 18.\n\nYour best interests come first in any decision that affects you.\n\nYou have the right to give your opinion on matters that affect you. Adults must listen, taking your age and maturity into account.\n\nYou have the right to health care, education, food, clothing and shelter. A child cannot be refused medical treatment because of religious or other beliefs.\n\nNo one may torture a child or treat her cruelly or in a way that degrades her. This includes harmful cultural practices.\n\nNo one may force a child into a betrothal, a dowry deal or a marriage. The minimum age for marriage is 18.\n\nBreaking these rules is a crime.\n\nAnyone who knows a child is being abused, or needs care and protection, must report it to the Department of Social Welfare.\n\nWhat Social Welfare does: an officer investigates. If the child is not in urgent need, she may be referred to a Child Panel. If she has been abused or needs urgent care, the officer, with the police, can take her to a place of safety for up to seven days.\n\nWork: harmful child labour is banned. The usual minimum age for work is 15. Light work that does not harm health or schooling is allowed from 13. Hazardous work is only for people aged 18 and over. Children may not work at night, between 8 in the evening and 6 in the morning.\n\n**Source:** Children's Act, 1998 (Act 560), as amended in 2016 (Act 937)",
+      "sort_order": 100
+    },
+    {
+      "id": "ART-11",
+      "kind": "legal",
+      "category": "law",
+      "title": "Children accused of an offence",
+      "summary": "This law sets special rules for children who are accused of a crime.",
+      "body": "**Status:** In force\n\nThis law sets special rules for children who are accused of a crime.\n\nIt is not the law for reporting abuse of a child. For that, see the Children's Act.\n\n**Source:** Juvenile Justice Act, 2003 (Act 653)",
+      "sort_order": 110
+    },
+    {
+      "id": "ART-12",
+      "kind": "legal",
+      "category": "law",
+      "title": "Trafficking",
+      "summary": "Trafficking is using or moving a person to exploit her. It is a serious crime, and anyone who knows about it must tell the police.",
+      "body": "**Status:** In force\n\nTrafficking means recruiting, moving, hiding, selling or receiving a person in order to exploit her. It can happen inside Ghana or across borders. It may involve threats, force, kidnapping, lies, abuse of power, taking advantage of someone who is vulnerable, or payments to get someone's consent.\n\nExploitation includes sexual exploitation, forced labour, slavery and similar practices, and the removal of organs. Selling a person, or placing her somewhere to be exploited, is also trafficking.\n\nIf a child is trafficked, it does not matter if she, her parents or her guardian agreed.\n\nTrafficking someone, or helping to arrange it, carries a prison sentence of at least five years. Handing a person over to traffickers is also a crime, even for a parent. Using a trafficked person is a crime too.\n\nAnyone who knows about trafficking must tell the police. You can also tell CHRAJ, the Department of Social Welfare, the Legal Aid Commission or a trusted civil society organisation.\n\nSomeone can be tried in Ghana for trafficking done in another country, if it would have been trafficking in Ghana.\n\n**Source:** Human Trafficking Act, 2005 (Act 694), as amended by Act 784 (2009), with the Human Trafficking Regulations (L.I. 2219)",
+      "sort_order": 120
+    },
+    {
+      "id": "ART-13",
+      "kind": "legal",
+      "category": "law",
+      "title": "Your rights at work",
+      "summary": "You are protected from sexual harassment and unfair treatment at work.",
+      "body": "**Status:** In force\n\nSexual harassment at work means unwelcome, offensive or repeated sexual advances or requests from an employer, a boss or a co-worker. It covers men and women.\n\nYou may leave your job because of ill-treatment or sexual harassment. If you resign for this reason, or because your employer ignored your repeated complaints about sexual harassment, the law treats it as unfair dismissal.\n\nYou can complain to the National Labour Commission. It can order that you get your job back or are paid compensation.\n\nAn employer may not treat a worker or job applicant unfairly because of gender, race, ethnic origin, religion, social or economic status, disability or politics. Dismissing someone because of gender, pregnancy, maternity leave or disability is unfair.\n\nYoung workers (aged 18 to 20): employers may not give them work likely to harm their body or morals, or work underground in a mine. The regulations list work young people may not do, such as lifting very heavy loads or working with dangerous chemicals. A person under 18 cannot be sent abroad for work.\n\nForcing anyone to work is a crime.\n\n**Source:** Labour Act, 2003 (Act 651), with the Labour Regulations, 2007 (L.I. 1833)",
+      "sort_order": 130
+    },
+    {
+      "id": "ART-14",
+      "kind": "legal",
+      "category": "law",
+      "title": "Rights of people with disabilities",
+      "summary": "No one may discriminate against or abuse a person with a disability.",
+      "body": "**Status:** In force\n\nNo one may discriminate against a person with a disability, exploit her, or treat her in an abusive or degrading way. An employer may not discriminate against a worker or job applicant because of disability.\n\nHaving a disability is never an excuse for abuse. You have the same right to protection, dignity and services as anyone else.\n\n**Source:** Persons with Disability Act, 2006 (Act 715)",
+      "sort_order": 140
+    },
+    {
+      "id": "ART-15",
+      "kind": "legal",
+      "category": "law",
+      "title": "Gender equity",
+      "summary": "This law is about fair treatment and equal chances for women and men. It does not replace the police when a crime has been committed.",
+      "body": "**Status:** In force\n\nThis law is about fair treatment and equal chances for women and men in public life, politics, work, school and society. It set up a Gender Equity Committee that checks progress, handles complaints and teaches the public.\n\nIt does not replace the police when a crime has been committed.\n\n**Source:** Affirmative Action (Gender Equity) Act, 2024 (Act 1121), with the Affirmative Action (Gender Equity) Regulations, 2026 (L.I. 2522)",
+      "sort_order": 150
+    },
+    {
+      "id": "ART-16",
+      "kind": "legal",
+      "category": "law",
+      "title": "Social protection and support",
+      "summary": "This law sets up national support for people living in poverty or at risk.",
+      "body": "**Status:** In force\n\nThis law sets up a national system of support for people living in poverty or at risk. It includes help for people in need, insurance schemes and emergency support. It is paid for from a Social Protection Fund.\n\nIt does not deal with crimes such as sexual assault or domestic violence. But Social Welfare can tell you what support is available.\n\n**Source:** Social Protection Act, 2025 (Act 1148), with the Social Protection Regulations, 2026 (L.I. 2521)",
+      "sort_order": 160
+    },
+    {
+      "id": "ART-17",
+      "kind": "legal",
+      "category": "law",
+      "title": "Protection if you are helping the police or a court",
+      "summary": "This law protects people who are at risk because they are helping the police or a court.",
+      "body": "**Status:** In force\n\nThis law set up the Witness Protection Agency and a Witness Protection Programme. They are for people at risk because they are helping with a police investigation or a court case. The Agency decides who is admitted, with the Attorney-General.\n\nIf you are threatened because you are helping the police or a court, tell the investigating officer or the prosecutor straight away. Ask if you can be referred. Protection is not automatic. You will be assessed first.\n\n**Source:** Witness Protection Act, 2018 (Act 975)",
+      "sort_order": 170
+    },
+    {
+      "id": "ART-18",
+      "kind": "legal",
+      "category": "law",
+      "title": "Free legal help",
+      "summary": "The Legal Aid Commission gives free legal help to people who cannot afford a lawyer.",
+      "body": "**Status:** In force\n\nThis law created the Legal Aid Commission. It gives legal help to people who cannot afford a lawyer.\n\nYou, or someone helping you, can ask the Commission for legal advice and help with reporting, protection orders and court.\n\n**Source:** Legal Aid Commission Act, 2018 (Act 977)",
+      "sort_order": 180
+    },
+    {
+      "id": "ART-19",
+      "kind": "legal",
+      "category": "law",
+      "title": "Complaints about unfair treatment by public bodies",
+      "summary": "CHRAJ looks into human rights abuses, discrimination and unfair treatment by public bodies.",
+      "body": "**Status:** In force\n\nCHRAJ (the Commission on Human Rights and Administrative Justice) looks into human rights abuses, discrimination and unfair treatment by public bodies.\n\nIf a public body has treated you unfairly, you can ask CHRAJ if it can take up your complaint. If you are in danger or a crime has been committed, go to the police first.\n\n**Source:** Commission on Human Rights and Administrative Justice Act, 1993 (Act 456); Articles 216 to 230 of the Constitution",
+      "sort_order": 190
+    },
+    {
+      "id": "ART-20",
+      "kind": "legal",
+      "category": "law",
+      "title": "The Constitution of Ghana, 1992",
+      "summary": "Ghana's highest law protects your basic rights, including your right to be treated equally and with dignity.",
+      "body": "**Status:** Supreme law\n\nThe Constitution is Ghana's highest law.\n\nThe government, Parliament and the courts must respect your basic rights. The courts can enforce them.\n\nYou have the right to life. You may not be arrested or locked up unlawfully.\n\nYour dignity must be respected. Torture and cruel or degrading treatment are forbidden.\n\nNo one may hold you in slavery or force you to work.\n\nEveryone is equal before the law. No one may discriminate against you because of your gender.\n\nYour home, property and private communications are protected from unlawful interference.\n\nYou have the right to equal chances in education, including free basic schooling that every child must attend.\n\nCustoms that degrade a person or harm her body or mind are banned.\n\nWomen have special protections, including maternity protection and equal chances in training and promotion.\n\nChildren must be protected from physical and moral harm, including abuse and neglect. A child cannot be denied medical treatment or education because of religious or other beliefs.\n\nPeople with disabilities have the right to dignity and protection from exploitation and abuse.\n\n**Source:** Constitution of Ghana, 1992",
+      "sort_order": 200
+    },
+    {
+      "id": "ART-21",
+      "kind": "legal",
+      "category": "international",
+      "title": "Promises Ghana has made to protect you",
+      "summary": "Ghana has signed international agreements to protect women and children. Ghanaian law is what a court applies first.",
+      "body": "Ghana has agreed to these international promises. They bind Ghana as a country. Whether a court can apply one directly depends on Ghanaian law. That is why the Ghanaian laws on this site matter.\n\nUN Convention on the Rights of the Child (1989): Ghana was the first country to ratify it, in 1990. It protects children from violence, abuse, neglect, sexual exploitation, abduction, sale and trafficking. It also protects your right to be heard, to education and to privacy.\n\nCEDAW, the UN convention on ending discrimination against women: Ghana ratified it in 1986. It requires an end to discrimination against women in education, work, health and family life. It also requires action against harmful practices and trafficking.\n\nAfrican Charter on the Rights and Welfare of the Child: Ghana ratified it in 2005. It protects children from abuse, torture, harmful cultural practices, sexual exploitation, sale, trafficking and abduction.\n\nMaputo Protocol (Rights of Women in Africa): Ghana ratified it in 2007. It protects women's and girls' dignity, bodily integrity and security, and their right to education and health. It calls for an end to harmful practices.\n\n**Source:** UN CRC (1989); CEDAW (1986); African Charter on the Rights and Welfare of the Child (2005); Maputo Protocol (2007)",
+      "sort_order": 210
+    },
+    {
+      "id": "ART-22",
+      "kind": "legal",
+      "category": "about",
+      "title": "About this page (disclaimer)",
+      "summary": "This page explains Ghanaian law in plain language. It is not legal advice.",
+      "body": "This page explains Ghanaian law in plain language. It is not legal advice. It cannot replace the police, a doctor, a lawyer or a court.\n\nLaws can change, and how a law applies depends on your situation. For advice about your own case, contact the Legal Aid Commission or a lawyer.\n\nContent reviewed: 30 November 2026. Wording simplified: 2 December 2026.",
+      "sort_order": 220
+    },
+    {
+      "id": "ART-H1",
+      "kind": "health",
+      "category": "health",
+      "title": "Getting medical care after an assault",
+      "summary": "Your safety and urgent medical care come first.",
+      "body": "Your safety and urgent medical care come first.\n\nGo to the nearest hospital or clinic. A health worker can treat injuries, check for pregnancy and infections, and explain how injuries can be recorded.\n\nYou can get urgent treatment without first making a police report. Tell the staff that you have experienced violence or sexual assault, and ask about referrals and specialist services.\n\nIf you can, try not to wash or throw away your clothing before you get medical advice. But do not delay care because you already have. You can still get help.\n\nFor an ambulance, call 112 or 193.\n\n**Source:** Verified legal section; verified directory (Ghana Health Service)",
+      "sort_order": 230
+    },
+    {
+      "id": "ART-H2",
+      "kind": "health",
+      "category": "health",
+      "title": "Free medical treatment after domestic violence",
+      "summary": "If the police help you get treatment, you are entitled to free medical treatment from the State. The police give you a medical form and, where needed, send you to a health facility.",
+      "body": "**Status:** In force\n\nIf the police help you get treatment, you are entitled to free medical treatment from the State. The police give you a medical form and, where needed, send you to a health facility.\n\nIn an emergency or a life-threatening situation, you can receive free treatment before you make a police complaint.\n\nA court can also order the person who harmed you to pay your medical costs.\n\n**Source:** Domestic Violence Act, 2007 (Act 732), sections 8 and 17",
+      "sort_order": 240
+    },
+    {
+      "id": "ART-H3",
+      "kind": "health",
+      "category": "health",
+      "title": "Support for your mind and feelings after abuse",
+      "summary": "Distress after abuse is understandable. Being upset or distressed is never a reason for anyone to say you are lying.",
+      "body": "Distress after abuse is understandable. Being upset or distressed is never a reason for anyone to say you are lying.\n\nThe Mental Health Authority supports mental-health care and referrals. The Ghana Health Service can give psychological support or refer you to specialist care.\n\nThe Orange Support Centre (0800 111 222) offers emotional support. The Ghana Internet Safety Foundation's ShieldHER programme supports young women affected by online abuse.\n\nA court can order the person who harmed you to attend counselling, and you can ask for counselling as part of a domestic violence complaint.\n\n**Source:** Verified legal section; verified directory",
+      "sort_order": 250
+    },
+    {
+      "id": "ART-H4",
+      "kind": "health",
+      "category": "health",
+      "title": "Calling an ambulance",
+      "summary": "The National Ambulance Service gives emergency medical care and takes people to hospital, including after serious injuries from violence or sexual assault. It is available 24 hours a day, 7 days a week.",
+      "body": "The National Ambulance Service gives emergency medical care and takes people to hospital, including after serious injuries from violence or sexual assault. It is available 24 hours a day, 7 days a week.\n\nCall 112 (the Ministry of the Interior also lists 193). Say where you are, what has happened and a number where you can be reached.\n\nThe ambulance service looks after your health. Crimes are investigated by the police.\n\n**Source:** Verified directory (National Ambulance Service)",
+      "sort_order": 260
+    },
+    {
+      "id": "ART-H5",
+      "kind": "health",
+      "category": "health",
+      "title": "Using hospitals and clinics (Ghana Health Service)",
+      "summary": "Public hospitals, health centres and clinics can treat injuries, give sexual and reproductive health services and psychological support, and refer you to specialist care.",
+      "body": "Public hospitals, health centres and clinics can treat injuries, give sexual and reproductive health services and psychological support, and refer you to specialist care.\n\nGo to the nearest suitable facility and explain that you have experienced violence or sexual assault. You do not need a police report first.\n\nThe Ghana Health Service head office (030 398 2351) is for administrative enquiries only, not for medical care.\n\n**Source:** Verified directory (Ghana Health Service)",
+      "sort_order": 270
     }
-   ]
-  },
-  {
-   "id": "ORG-04",
-   "slug": "police-anti-human-trafficking-unit",
-   "name": "Police Anti-Human Trafficking Unit (AHTU)",
-   "category": "emergency-and-police",
-   "description": "Police unit. Investigates trafficking. Set up on 11 March 2008 under the Criminal Investigations Department. It is a Police unit, not a separate body.",
-   "services": "Tell the Police straight away if someone is being held, transported or exploited.",
-   "address": "Report at the nearest police station and ask for the unit",
-   "website": "https://police.gov.gh/",
-   "hours": "Police emergency reporting: 24 hours, 7 days a week",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "191",
-     "label": "Police emergency line, 24/7",
-     "is_emergency": true
-    },
-    {
-     "type": "phone",
-     "value": "18555",
-     "label": "Police emergency line, 24/7",
-     "is_emergency": true
-    },
-    {
-     "type": "phone",
-     "value": "112",
-     "label": "General emergency line, 24/7",
-     "is_emergency": true
-    }
-   ]
-  },
-  {
-   "id": "ORG-05",
-   "slug": "ghana-health-service",
-   "name": "Ghana Health Service (hospitals and clinics)",
-   "category": "health-care",
-   "description": "Public health service. Runs public hospitals, health centres and clinics. Can treat injuries, check for pregnancy and infections, give sexual and reproductive health care and emotional support, and refer you to specialists.",
-   "services": "You can get urgent treatment without first making a police report. For an ambulance call 112 or 193.",
-   "address": "For care: your nearest hospital or health facility. Head office: Dodoo Lane, Osu, Accra. Postal: PMB, Ministries, Accra",
-   "website": "https://ghs.gov.gh/reach-us/",
-   "hours": "Head office: Monday to Friday, 8:00 a.m. to 5:00 p.m.",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "030 398 2351",
-     "label": "Head office (administrative enquiries only), Mon-Fri 8am-5pm",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "info@ghs.gov.gh",
-     "label": null,
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-06",
-   "slug": "legal-aid-commission",
-   "name": "Legal Aid Commission",
-   "category": "legal-help",
-   "description": "Statutory commission. Gives free legal advice, representation and help with court to people who qualify. Can help with protection orders, family matters and reporting.",
-   "services": "You, or someone on your behalf, can apply. The Commission may ask about your circumstances.",
-   "address": "Former Prosecution Division Building, Office of the Attorney-General and Ministry of Justice, Ministry of Lands and Natural Resources area, Starlets 91 Road, Accra. Regional offices: see website",
-   "website": "https://www.lac.gov.gh/",
-   "hours": "Monday to Friday, 8:00 a.m. to 4:00 p.m.",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "030 297 5749",
-     "label": "Head office, Mon-Fri 8am-4pm",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "030 297 5758",
-     "label": "Head office, Mon-Fri 8am-4pm",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "info@lac.gov.gh",
-     "label": null,
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-07",
-   "slug": "fida-ghana",
-   "name": "FIDA-Ghana (International Federation of Women Lawyers)",
-   "category": "legal-help",
-   "description": "Non-profit (NGO). Women lawyers who give free or low-cost legal help (depending on the service) to women, children and vulnerable people: domestic violence, discrimination, child rights, inheritance and custody.",
-   "services": "Email, use the contact form on the website, or visit the office. Explain the problem and what help you need. FIDA-Ghana is not a government body.",
-   "address": "Madina Estates, Accra",
-   "website": "https://www.fida.org.gh/",
-   "hours": "Monday to Thursday, 8:30 a.m. to 3:00 p.m.",
-   "contacts": [
-    {
-     "type": "email",
-     "value": "info@fida.org.gh",
-     "label": null,
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-08",
-   "slug": "chraj",
-   "name": "Commission on Human Rights and Administrative Justice (CHRAJ)",
-   "category": "legal-help",
-   "description": "Statutory commission. Looks into human-rights violations, discrimination, and unfair treatment or misconduct by public bodies and officials. Not an emergency service. For crimes such as assault or rape, go to the police.",
-   "services": "Free. Complain in any language, in person, by phone, email, post or fax. Complain as soon as you can, generally within 12 months.",
-   "address": "Head office: Old Parliament House, High Street, Accra. Postal: P.O. Box AC 489, Accra. Regional offices across Ghana: see website",
-   "website": "https://chraj.gov.gh/",
-   "hours": "Monday to Friday, 8:00 a.m. to 6:00 p.m.",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "0800 330 330",
-     "label": "Toll-free, Mon-Fri 8am-6pm",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "030 266 2150",
-     "label": "Head office, Mon-Fri 8am-6pm",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "info@chraj.gov.gh",
-     "label": null,
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-09",
-   "slug": "ark-foundation-ghana",
-   "name": "The Ark Foundation",
-   "category": "shelter-and-survivor-support",
-   "description": "Non-profit (NGO). Supports women and children affected by abuse, with safe shelter and crisis support. Associated with opening Ghana's first domestic-violence shelter in 1999.",
-   "services": "Call and explain what is making you unsafe and what help you need. You can ask about shelter, crisis support and referrals.",
-   "address": "Not listed",
-   "website": "https://www.arkfoundationghana.org/",
-   "hours": "Crisis hotline: 24 hours, 7 days a week",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "024 377 7773",
-     "label": "Crisis hotline, 24/7",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "info@arkfoundationghana.org",
-     "label": null,
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-10",
-   "slug": "orange-support-centre",
-   "name": "Orange Support Centre",
-   "category": "shelter-and-survivor-support",
-   "description": "Ministry service (helpline). Professional support for people affected by domestic abuse: emotional support, legal help, referrals to emergency shelters, and information on sexual and gender-based violence and sexual and reproductive health rights. Part of the Ministry of Gender, Children and Social Protection.",
-   "services": "Call, explain the abuse or safety concern, and ask for emotional support, legal help or a shelter referral. Criminal complaints go to the Police.",
-   "address": "Not listed",
-   "website": "https://www.mogcsp.gov.gh/",
-   "hours": "Not stated",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "0800 111 222",
-     "label": "Toll-free helpline",
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-11",
-   "slug": "helpline-of-hope",
-   "name": "Helpline of Hope",
-   "category": "government-and-social-welfare",
-   "description": "Ministry service (helpline). One place to report and follow up concerns about child abuse, trafficking, sexual harassment and other problems affecting vulnerable people. Part of the Ministry of Gender, Children and Social Protection.",
-   "services": "Reports are passed to the right programmes and organisations. For an immediate threat or suspected crime, contact the Police too.",
-   "address": "Online case management: https://ucms.mogcsp.gov.gh/",
-   "website": "https://ucms.mogcsp.gov.gh/",
-   "hours": "Not stated",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "0800 800 800",
-     "label": "Toll-free helpline",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "0800 900 900",
-     "label": "Toll-free helpline",
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-12",
-   "slug": "department-of-social-development",
-   "name": "Department of Social Development (formerly Social Welfare)",
-   "category": "government-and-social-welfare",
-   "description": "Government department. Helps with child abuse, neglect, abandonment, trafficking and family welfare. Can investigate child-abuse reports and arrange a place of safety for a child.",
-   "services": "The law asks anyone who knows a child is being abused to report it here.",
-   "address": "The Social Welfare and Community Development office at your Metropolitan, Municipal or District Assembly",
-   "website": null,
-   "hours": "Not stated",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "0800 800 800",
-     "label": "Toll-free helpline (via Helpline of Hope)",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "0800 900 900",
-     "label": "Toll-free helpline (via Helpline of Hope)",
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-13",
-   "slug": "mogcsp",
-   "name": "Ministry of Gender, Children and Social Protection (MoGCSP)",
-   "category": "government-and-social-welfare",
-   "description": "Government ministry. The Government's ministry for women, children and social protection. Runs the Domestic Violence Secretariat, the Human Trafficking Secretariat and the Helpline of Hope, and can refer you to shelter, psychosocial support and social-protection services.",
-   "services": "To report a crime, contact the Police or DOVVSU.",
-   "address": "P.O. Box MBO 186, Ministries, Accra, Ghana",
-   "website": "https://www.mogcsp.gov.gh/",
-   "hours": "Not stated",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "030 268 8181",
-     "label": "Ministry office",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "030 268 8187",
-     "label": "Ministry office",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "030 268 8184",
-     "label": "Ministry office",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "info@mogcsp.gov.gh",
-     "label": null,
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-14",
-   "slug": "human-trafficking-secretariat",
-   "name": "Human Trafficking Secretariat",
-   "category": "government-and-social-welfare",
-   "description": "Government secretariat (MoGCSP). Coordinates the national response to trafficking: prevention, protecting victims and reporting. Covers trafficking for sexual exploitation, forced labour, domestic servitude and forced marriage.",
-   "services": "Report suspected trafficking to the Helpline of Hope, the Ministry or the Police. Say where the person is, what is happening, and whether they are in immediate danger.",
-   "address": "Through the Ministry (see ORG-13)",
-   "website": "https://www.mogcsp.gov.gh/",
-   "hours": "Not stated",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "030 268 8181",
-     "label": "Ministry office",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "030 268 8187",
-     "label": "Ministry office",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "030 268 8184",
-     "label": "Ministry office",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "0800 800 800",
-     "label": "Helpline of Hope (toll-free)",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "0800 900 900",
-     "label": "Helpline of Hope (toll-free)",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "info@mogcsp.gov.gh",
-     "label": null,
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-15",
-   "slug": "cyber-security-authority",
-   "name": "Cyber Security Authority (CSA)",
-   "category": "online-safety",
-   "description": "Statutory authority. Takes reports of online abuse: cyberstalking, online harassment, sextortion, threats to publish intimate pictures, cyberbullying and other online harm. Its response team is called CERT-GH.",
-   "services": "Where it is safe, keep screenshots, account names, links, dates and threatening messages. You can also report to the Police. Report: https://www.csa.gov.gh/report",
-   "address": "3rd Floor, NCA Tower, 6 Airport By-pass Road, Accra",
-   "website": "https://www.csa.gov.gh/",
-   "hours": "Incident reporting: 24 hours, 7 days a week",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "292",
-     "label": "Call or text reporting line, 24/7",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "050 160 3111",
-     "label": "WhatsApp reporting, 24/7",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "030 397 2530",
-     "label": "Office",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "030 397 2531",
-     "label": "Office",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "report@csa.gov.gh",
-     "label": "Reports",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "info@csa.gov.gh",
-     "label": "General",
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-16",
-   "slug": "police-cyber-crime-unit",
-   "name": "Police Cyber Crime Unit",
-   "category": "online-safety",
-   "description": "Police unit. The Police unit that investigates crimes committed online or with digital devices, including online child exploitation, offences against women and children online, cyber fraud and threats.",
-   "services": "Ask the station to refer you to the Cyber Crime Unit. Do not delete or change messages, links, usernames or dates. If you are in danger, do not wait to complete an online report.",
-   "address": "Criminal Investigations Department Headquarters, Accra (walk in), or any police station. Digital address: GH-GA-017-5088",
-   "website": "https://police.gov.gh/en/index.php/cyber-crime/",
-   "hours": "Not stated. Police emergency lines: 24 hours",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "191",
-     "label": "Police emergency line, 24/7",
-     "is_emergency": true
-    },
-    {
-     "type": "phone",
-     "value": "18555",
-     "label": "Police emergency line, 24/7",
-     "is_emergency": true
-    }
-   ]
-  },
-  {
-   "id": "ORG-17",
-   "slug": "ghana-internet-safety-foundation",
-   "name": "Ghana Internet Safety Foundation (CyberClinic)",
-   "category": "online-safety",
-   "description": "Non-profit (NGO). Confidential guidance and referrals for cyberbullying, online harassment, stalking, impersonation, sextortion, image-based abuse and online child exploitation. Its ShieldHER programme supports young women affected by online abuse.",
-   "services": "A guidance and referral service, not an emergency service. An immediate reply is not guaranteed. If you are in danger, call the Police. Get help: https://gisfoundation.com/services/get-help/",
-   "address": "Accra: Darko Farms HQ, Nyaniba Estate, Osu, Accra. Head office: YMCA Building, adjacent to the Passport Office, Adum, Kumasi",
-   "website": "https://gisfoundation.com/",
-   "hours": "Not stated",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "267",
-     "label": "CyberClinic Helpline",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "info@gisfoundation.com",
-     "label": null,
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-18",
-   "slug": "data-protection-commission",
-   "name": "Data Protection Commission (DPC)",
-   "category": "online-safety",
-   "description": "Statutory regulator. Handles complaints when your personal information, such as your picture or contact details, has been collected, shared or exposed unlawfully. It does not investigate threats, blackmail or sexual offences.",
-   "services": "Describe what happened and keep messages and screenshots. If it also involves threats, blackmail or stalking, report to the Police or Cyber Security Authority too.",
-   "address": "Former Information Services Department (third floor), opposite the Accra City Campus of the University of Ghana, Accra. Digital address: GA-076-8230",
-   "website": "https://dataprotection.org.gh/",
-   "hours": "Monday to Friday, 9:00 a.m. to 5:00 p.m.",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "+233 25 630 1533",
-     "label": "Main line, Mon-Fri 9am-5pm",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "025 630 2031",
-     "label": "Compliance line, Mon-Fri 9am-5pm",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "050 617 7975",
-     "label": "WhatsApp",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "info@dataprotection.org.gh",
-     "label": null,
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "support@dataprotection.org.gh",
-     "label": null,
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-19",
-   "slug": "national-communications-authority",
-   "name": "National Communications Authority (NCA)",
-   "category": "online-safety",
-   "description": "Statutory regulator. Handles complaints about phone and communications companies, including unwanted promotional messages. It does not investigate harassment or abuse.",
-   "services": "Complain to your phone company first and keep the reference number. If it is not resolved, go to the NCA. For threats, harassment or sextortion, go to the Police or Cyber Security Authority. Complaints portal: https://complaints.nca.org.gh/",
-   "address": "No. 6 Airport City, Accra, Ghana",
-   "website": "https://nca.org.gh/",
-   "hours": "Not stated",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "0800 303 030",
-     "label": "Consumer complaints (toll-free)",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "030 701 1419",
-     "label": "Complaints hotline",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "complaints@nca.org.gh",
-     "label": null,
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-20",
-   "slug": "child-online-africa",
-   "name": "Child Online Africa",
-   "category": "online-safety",
-   "description": "Non-profit (NGO). Child-focused organisation doing research, resources and advocacy for children's safety online. Not a reporting service or emergency line.",
-   "services": "Contact by phone, email or the website form to ask about its resources, research and campaigns. Contact: https://www.childonlineafrica.org/contact-us",
-   "address": "Accra Sports Stadium, Accra",
-   "website": "https://childonlineafrica.org/",
-   "hours": "Not stated",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "+233 57 100 0001",
-     "label": "Main line",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "info@childonlineafrica.org",
-     "label": null,
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "childonlineafrica@gmail.com",
-     "label": null,
-     "is_emergency": false
-    }
-   ]
-  },
-  {
-   "id": "ORG-21",
-   "slug": "media-foundation-for-west-africa",
-   "name": "Media Foundation for West Africa (MFWA)",
-   "category": "online-safety",
-   "description": "Non-profit (NGO). Regional organisation that defends digital rights and speaks out against online violence against women, including women journalists and women in public life. Not an emergency line or a case-reporting service.",
-   "services": "Report crimes to the Police or the Cyber Security Authority. Contact: https://mfwa.org/contact-us/",
-   "address": "FA 678 Aar-Baakor Street, Ogbojo, Adentan Municipality, Accra, Ghana",
-   "website": "https://mfwa.org/",
-   "hours": "Not stated",
-   "contacts": [
-    {
-     "type": "phone",
-     "value": "+233 302 555 327",
-     "label": "Main line",
-     "is_emergency": false
-    },
-    {
-     "type": "phone",
-     "value": "+233 302 955 213",
-     "label": "Main line",
-     "is_emergency": false
-    },
-    {
-     "type": "email",
-     "value": "info@mfwa.org",
-     "label": null,
-     "is_emergency": false
-    }
-   ]
-  }
- ],
- "articles": [
-  {
-   "id": "ART-01",
-   "kind": "legal",
-   "category": "start",
-   "title": "It is not your fault",
-   "summary": "Whatever has happened, it is not your fault.",
-   "body": "Whatever has happened, it is not your fault.\n\nYou are not to blame because you trusted someone, accepted a gift, sent a message or a photo, were in a relationship with them, waited before telling anyone, or did not fight back.\n\nYou do not need to report to anyone, or share your name, to read this page.",
-   "sort_order": 10
-  },
-  {
-   "id": "ART-02",
-   "kind": "legal",
-   "category": "start",
-   "title": "You do not need to know the law to report",
-   "summary": "Say what happened, when and where it happened, who was involved if you know, whether you are in danger, and what help you need. You can report even if time has passed.",
-   "body": "Say what happened, when and where it happened, who was involved if you know, whether you are in danger, and what help you need. You can report even if time has passed.\n\nIf the first person you tell dismisses you, go to another place. Write down when and where you reported, and any reference number you were given.",
-   "sort_order": 20
-  },
-  {
-   "id": "ART-03",
-   "kind": "legal",
-   "category": "start",
-   "title": "What the ages mean",
-   "summary": "A child is anyone under 18.",
-   "body": "A child is anyone under 18.\n\nUnder 16: sex with you is defilement (section 101), a crime, even if you seemed to agree. The law treats a child under 16's consent as void.\n\n16 or over: the rape law (sections 97 and 98) applies.\n\nIf you are 16 or 17, you are still a child and still protected by the child-protection laws.\n\n**Source:** Children's Act; Cybersecurity Act; Criminal Offences Act",
-   "sort_order": 30
-  },
-  {
-   "id": "ART-04",
-   "kind": "legal",
-   "category": "law",
-   "title": "Protection from online harm",
-   "summary": "This law protects you from online grooming, sexual extortion and the sharing of intimate images. It also set up the Cyber Security Authority, which promotes the protection of children online.",
-   "body": "**Status:** In force\n\nThis law protects you from online grooming, sexual extortion and the sharing of intimate images. It also set up the Cyber Security Authority, which promotes the protection of children online.\n\nSection 62, sexual images of a child: it is a crime to take, allow to be taken, make, share, stream (including live-stream) or keep an indecent image of a child on a phone, computer or online. This covers photos, videos, recordings, drawings, writing and audio that show or promote sexual activity involving children. Penalty: 5 to 10 years in prison, a fine of 2,500 to 5,000 penalty units, or both. For you: do not forward, repost or download a sexual image of a child to prove what happened. Keep the username, links, messages and dates, and ask the police or the Cyber Security Authority how to handle the image safely.\n\nSection 63, grooming a child online: it is a crime to use a phone, computer or online service to seduce, solicit, lure, groom or entice a child, or someone the person believes is a child, for sexual activity. Trying to do it is also a crime. Penalty: 5 to 15 years in prison.\n\nSection 64, people who run online services: the owner or operator of an online service who helps with grooming a child, or lets the service be used for it, commits the same offence. Penalty: 5 to 15 years in prison.\n\nSection 65, cyberstalking a child: it is a crime to collect, send, post, buy, sell or exchange a child's personal details in order to arrange a meeting for sex or sexual activity. This is not a general offence for every unwanted message. Penalty: 5 to 15 years in prison.\n\nSection 66, sexual extortion (sextortion): it is a crime to threaten to share a private or intimate image of a person, a child included, in order to harass, threaten, coerce or intimidate her, to get money or another benefit, or to force sexual activity. Penalty: 10 to 25 years in prison. For you: you do not have to pay. Keep the evidence and call or text 292, or tell the police.\n\nSection 67, sharing intimate images without consent: it is a crime to deliberately share an intimate image of an identifiable person without her consent, intending to cause her serious emotional distress, where she could reasonably expect privacy. Penalty: 1 to 3 years in prison. For you: if someone sends you a private image, that never gives them or anyone else the right to share it.\n\nSection 68, threatening to share intimate images: it is a crime to threaten to share an intimate image or recording where the threat would cause distress and would reasonably make her fear it will be carried out. It does not matter whether money or sex is demanded. Penalty: 1 to 3 years in prison.\n\nSection 87, taking harmful content down: on a court order, the Cyber Security Authority can authorise a service provider to block, filter or take down illegal content and phone numbers used for malicious purposes. The grounds include protecting children. This needs a court order, so it is not instant.\n\n**Source:** Cybersecurity Act, 2020 (Act 1038)",
-   "sort_order": 40
-  },
-  {
-   "id": "ART-05",
-   "kind": "legal",
-   "category": "law",
-   "title": "Cyberbullying: a proposed law, not yet in force",
-   "summary": "A draft Cybersecurity (Amendment) Bill, 2025 would add a section 67A on cyberbullying and online harassment, covering bullying, threatening or lewd messages, persistent contact, fake profiles and tracking. It is still only proposed and is…",
-   "body": "**Status:** Proposed (not in force)\n\nA draft Cybersecurity (Amendment) Bill, 2025 would add a section 67A on cyberbullying and online harassment, covering bullying, threatening or lewd messages, persistent contact, fake profiles and tracking. It is still only proposed and is not in force.\n\nThe laws above already make grooming, sextortion and sharing intimate images crimes, and you can report them now.\n\n**Source:** Cybersecurity (Amendment) Bill, 2025 (draft)",
-   "sort_order": 50
-  },
-  {
-   "id": "ART-06",
-   "kind": "legal",
-   "category": "law",
-   "title": "Your personal information",
-   "summary": "This law protects your personal information and set up the Data Protection Commission.",
-   "body": "**Status:** In force\n\nThis law protects your personal information and set up the Data Protection Commission.\n\nAnyone who handles personal information must follow eight principles (section 17): accountability, lawful processing, a clear purpose, further use that fits that purpose, accurate information, openness, security safeguards, and the person's own participation.\n\nOrganisations that handle personal data must register with the Commission (section 27).\n\nYou have rights over your own information (section 35), and you can complain to the Commission if it is mishandled.\n\nFor you: be careful about sharing your name, address, school, phone number, location, photos and health information with people or organisations you do not know.\n\n**Source:** Data Protection Act, 2012 (Act 843)",
-   "sort_order": 60
-  },
-  {
-   "id": "ART-07",
-   "kind": "legal",
-   "category": "law",
-   "title": "False and unlawfully shared communications",
-   "summary": "Section 76, false communications: it is a crime to knowingly send a false or misleading message through an electronic communications service that is likely to harm a life-saving service or endanger someone's safety. This is not a general…",
-   "body": "**Status:** In force\n\nSection 76, false communications: it is a crime to knowingly send a false or misleading message through an electronic communications service that is likely to harm a life-saving service or endanger someone's safety. This is not a general law against insults or every false statement online.\n\nSection 79, confidentiality: it is a crime to intentionally disclose a communication you know was obtained unlawfully, or to use or disclose personal information in breach of the Act.\n\n**Source:** Electronic Communications Act, 2008 (Act 775)",
-   "sort_order": 70
-  },
-  {
-   "id": "ART-08",
-   "kind": "legal",
-   "category": "law",
-   "title": "Violence and sexual offences",
-   "summary": "This is Ghana's main criminal law on violence and sexual offences. You do not need to know which offence was committed before you report.",
-   "body": "**Status:** In force\n\nThis is Ghana's main criminal law on violence and sexual offences. You do not need to know which offence was committed before you report.\n\nRape (sections 97 and 98): as the law stands, rape is carnal knowledge, meaning penetration of the vagina by the penis, of a girl or woman aged 16 or over without her consent. Penalty: 5 to 25 years in prison. Sexual violence that does not fit this definition is still a crime, for example indecent assault (section 103) or unnatural carnal knowledge (section 104).\n\nDefilement (section 101): it is a crime to have natural or unnatural carnal knowledge of a child under 16, whether or not the child seemed to agree. Penalty: 7 to 25 years in prison.\n\nIndecent assault (section 103): it is a crime to forcibly make sexual bodily contact with someone without her consent, or to sexually violate her body in a way that falls short of rape or unnatural carnal knowledge.\n\nLetting a child be defiled in your home (section 106): a householder who permits the defilement of a child on his premises commits an offence.\n\nEncouraging a child into sex or prostitution (section 108): it is a crime to cause or encourage the seduction or prostitution of a child under 16.\n\nAbduction of a child (section 91): it is a crime to abduct a child under 18.\n\nThreats (sections 74 and 75): threatening harm and threatening death are both crimes.\n\nAssault (section 84 onwards): assault offences cover the use of force against another person without lawful reason.\n\nFemale genital mutilation (section 69A): it is a crime to excise, infibulate or otherwise mutilate any part of the labia minora, labia majora or clitoris. Sending, taking or agreeing to the taking of a person to a place for FGM, or agreeing to have it done, is also covered. Penalty for carrying out FGM: 5 to 10 years in prison.\n\nForcing someone to marry (section 109): it is an offence to use duress to make another person marry against her will.\n\n**Source:** Criminal Offences Act, 1960 (Act 29)",
-   "sort_order": 80
-  },
-  {
-   "id": "ART-09",
-   "kind": "legal",
-   "category": "law",
-   "title": "Violence in the home",
-   "summary": "Who it covers (section 2): people in a relationship that exists now or existed in the past: a husband or wife, someone who lives or lived with you as if married, or who is or was engaged to you, courting you, or in a romantic or close…",
-   "body": "**Status:** In force\n\nWho it covers (section 2): people in a relationship that exists now or existed in the past: a husband or wife, someone who lives or lived with you as if married, or who is or was engaged to you, courting you, or in a romantic or close relationship with you, whether or not it was sexual. It also covers the other parent of your child, family members related by blood, marriage or adoption, people who share your home, a parent or elderly relative, a house help in your household, and anyone a court decides is in a domestic relationship with you. It does not cover strangers or people you only know online. For those, see the Criminal Offences Act and the Cybersecurity Act.\n\nWhat counts (sections 1 and 5): physical abuse; sexual abuse (including contact with you by someone who knows they have HIV or another sexually transmitted infection and does not tell you); economic abuse; emotional, verbal and psychological abuse; harassment and intimidation; and any behaviour that harms your safety, health, privacy or dignity. A single act can be domestic violence, and so can a pattern of acts that look small one by one.\n\nIt is a crime (sections 3 and 4): the penalty is a fine of up to 500 penalty units, up to two years in prison, or both, and the court can order compensation to you. Consent is not an excuse for violence in the home. If a complaint has been made and you do not live together, the other person may not enter your home without your permission (section 3(4)).\n\nHarassment (section 42): includes sexual contact without consent, repeated unwanted sexual advances, repeatedly following, pursuing or approaching you, and persistent unwelcome communication, including watching or loitering near where you live, work or study, repeatedly phoning you, and repeatedly sending letters, emails or other messages to your home, school or workplace.\n\nReporting (sections 6 and 7): you, or anyone with information, can make a complaint to the police. A child can be helped by a next friend. A family member can complain for you if you cannot. A social worker, probation officer or health worker must make a complaint where it is in your interest. You can report at the police station where the other person lives, where you live, where it happened, or where you are staying for now. The police must respond to a request for help, even when the person asking is not the person being hurt.\n\nWhat the police must do (section 8): interview you, the other person and any witnesses; record your complaint in detail and, if you ask, give you a copy in a language you understand; help you get medical treatment; help you reach a place of safety; protect you while you collect your belongings; help and advise you to keep evidence; tell you your rights and the services available.\n\nArrest (sections 9 and 10): the police can arrest a person for domestic violence with or without a warrant, including on reasonable suspicion, or for breaking a protection order. Another person can arrest someone without a warrant if the violence happens in front of them or they reasonably suspect an offence, and must hand the person to the police within a reasonable time.\n\nProtection orders (sections 11 to 17): you can ask the High Court, Circuit Court or District Court for a protection order. The first application can be made without the other person being told, and it is heard in private, normally within 14 days. An interim order can last up to three months. A final order can last up to 12 months and can be extended. The court can order the other person not to assault you, lock you up, deprive you of food, water, clothing or shelter, force sexual contact, threaten, harass or emotionally abuse you, contact you at work or other places you go, contact you by phone or any other form of communication, come within 50 metres of you, enter your home if you do not share it, or damage, sell or hide property you have an interest in. The court can also order the person to attend counselling, move out and keep paying rent or maintenance, return or pay for damaged property, and pay your medical costs (section 17). The court cannot refuse an order only because you could also use other legal remedies (section 17(3)). It can extend an order to protect other people (section 19), and can send questions about a child's temporary custody to a Family Tribunal (section 18).\n\nLiving arrangements (section 20): the court can order the other person to leave the family home after considering social and psychological reports. A landlord cannot evict you only because you are not named on the lease where the court has given you exclusive use of the home.\n\nIf an order is broken (section 22): the penalty is a fine of 5 to 500 penalty units, 1 month to 2 years in prison, or both. For a repeat offence, it is a fine of 250 to 1,000 penalty units, up to 3 years in prison, or both.\n\nSettling out of court (section 24): in a criminal case that is not serious enough to need more than two years in prison, the court must refer the case to mediation and counselling if you say you want it settled out of court. It can also do so if it thinks the case can be settled and you agree. If the abuse happens again, the person is prosecuted.\n\nYour privacy (section 25): no one may publish a report of protection-order proceedings without the court's permission, and reports of criminal proceedings must protect the victim's identity. Breaking this rule is an offence with a fine of up to 250 penalty units, up to 12 months in prison, or both.\n\nYour other options (sections 26 and 27): a criminal charge does not stop you asking for a protection order. You can also bring a civil case for damages.\n\nSupport fund (section 29): the Act set up a Victims of Domestic Violence Support Fund for material support, shelters and the rescue and rehabilitation of victims.\n\n**Source:** Domestic Violence Act, 2007 (Act 732), with the Domestic Violence Regulations, 2016 (L.I. 2237)",
-   "sort_order": 90
-  },
-  {
-   "id": "ART-10",
-   "kind": "legal",
-   "category": "law",
-   "title": "Children's rights and protection",
-   "summary": "Who is a child (section 1): anyone below 18.",
-   "body": "**Status:** In force\n\nWho is a child (section 1): anyone below 18.\n\nYour best interests come first (section 2): they are the first consideration in any matter that affects you, for courts, institutions and individuals alike.\n\nYour right to be heard (section 11): you have the right to give your opinion on matters that affect you, and your views must be given weight according to your age and maturity.\n\nHealth, education and basic needs (section 8): you are entitled to health care, education, food, clothing and shelter. Medical treatment cannot be denied to a child because of religious or other beliefs.\n\nNo torture or degrading treatment (section 13): no one may subject a child to torture or to cruel, inhuman or degrading treatment or punishment. This includes harmful cultural practices that do this.\n\nNo forced betrothal, dowry or marriage (section 14): no one may force a child to be betrothed, to be the subject of a dowry transaction or to be married. The minimum age of marriage of any kind is 18.\n\nPenalty (section 15): breaking sections 2 to 14 is an offence, with a fine of up to 250 penalty units, up to one year in prison, or both.\n\nEveryone must report abuse (section 17): anyone with information about child abuse, or about a child who needs care and protection, must report it to the Department of Social Welfare.\n\nWhat Social Welfare does (sections 16, 18 and 19): District Assemblies, through their Social Welfare and Community Development Departments, protect children and investigate violations of their rights. Where there are reasonable grounds to suspect abuse or need, the Department sends a probation or social welfare officer to investigate. If the child is not in immediate need, she may be referred to a Child Panel. If the child has been abused or needs immediate care, the officer, with the police, can take her to a place of safety for up to seven days.\n\nChildren and work (sections 87 to 91): exploitative child labour is banned. The general minimum age for work is 15. Light work that does not harm health, development or schooling is allowed from 13. Hazardous work is only for people aged 18 and over. Children may not do night work, between 8 in the evening and 6 in the morning.\n\n**Source:** Children's Act, 1998 (Act 560), as amended in 2016 (Act 937)",
-   "sort_order": 100
-  },
-  {
-   "id": "ART-11",
-   "kind": "legal",
-   "category": "law",
-   "title": "Children accused of an offence",
-   "summary": "This law sets special procedures for children who are accused of an offence. It is not the law for reporting abuse of a child. For that, see the Children's Act.",
-   "body": "**Status:** In force\n\nThis law sets special procedures for children who are accused of an offence. It is not the law for reporting abuse of a child. For that, see the Children's Act.\n\n**Source:** Juvenile Justice Act, 2003 (Act 653)",
-   "sort_order": 110
-  },
-  {
-   "id": "ART-12",
-   "kind": "legal",
-   "category": "law",
-   "title": "Trafficking",
-   "summary": "What counts as trafficking (section 1): recruiting, transporting, transferring, harbouring, trading or receiving a person, within Ghana or across borders, by threats, force or other coercion, abduction, fraud, deception, abuse of power or…",
-   "body": "**Status:** In force\n\nWhat counts as trafficking (section 1): recruiting, transporting, transferring, harbouring, trading or receiving a person, within Ghana or across borders, by threats, force or other coercion, abduction, fraud, deception, abuse of power or taking advantage of someone's vulnerability, or by giving or receiving payments or benefits to get someone's consent. Exploitation includes at least sexual exploitation, forced labour or services, slavery or similar practices, servitude and the removal of organs. Placing a person for sale, in bonded placement, or in temporary or service placement where exploitation is the motive, is also trafficking.\n\nChildren: consent is no defence (section 1(4)): where a child is trafficked, the agreement of the child, her parents or her guardian cannot be used as a defence, even if there was no fraud, deception or abuse of power.\n\nPenalty (section 2): trafficking a person, or acting as an intermediary, carries a prison sentence of at least five years.\n\nGiving or using a trafficked person (sections 3 and 4): providing a person for trafficking is an offence even if the person is a parent. Using a trafficked person is also an offence. Each carries a prison sentence of at least five years.\n\nTelling the police (section 6): the law requires anyone with information about trafficking to inform the police. They may also tell CHRAJ, the Department of Social Welfare, the Legal Aid Commission or a reputable civil society organisation.\n\nTrafficking that crosses borders (section 8): someone can be tried and punished in Ghana for an act done elsewhere that would have been trafficking if done in Ghana.\n\n**Source:** Human Trafficking Act, 2005 (Act 694), as amended by Act 784 (2009), with the Human Trafficking Regulations (L.I. 2219)",
-   "sort_order": 120
-  },
-  {
-   "id": "ART-13",
-   "kind": "legal",
-   "category": "law",
-   "title": "Your rights at work",
-   "summary": "Sexual harassment at work (section 175): unwelcome, offensive or persistent sexual advances or requests made to a worker, man or woman, by an employer, a superior officer or a co-worker.",
-   "body": "**Status:** In force\n\nSexual harassment at work (section 175): unwelcome, offensive or persistent sexual advances or requests made to a worker, man or woman, by an employer, a superior officer or a co-worker.\n\nYour right to leave (section 15(b)): a worker may end her contract because of ill-treatment or sexual harassment.\n\nResigning counts as unfair dismissal (section 63(3)): if you resign because of ill-treatment, or because your employer failed to act on repeated complaints of sexual harassment, the law treats it as unfair termination.\n\nWhere to complain (section 64): the National Labour Commission can order reinstatement, re-employment or compensation.\n\nNo discrimination (sections 14 and 63): an employer may not discriminate against a worker or job applicant because of gender, race, ethnic origin, religion, social or economic status, disability or politics. Dismissal because of gender, pregnancy, maternity leave or disability is unfair.\n\nYoung workers (section 58 and the Regulations): under this Act, a young person is aged 18 or over and below 21. Employers may not give young persons work likely to expose them to physical or moral hazard, or work underground in a mine, on pain of a fine of up to 100 penalty units. The Regulations add that a young person may not be made to lift loads above 25 kilograms, work on scaffolds above 2.5 metres, work with radiation, poisonous gases or fumes, or dangerous chemicals, face excessive noise, fell timber, produce or screen pornography, or work in hotel areas likely to corrupt her moral development. A person under 18 cannot be sent abroad for employment under the Regulations.\n\nForced labour (section 116): forcing a person to work is an offence, with a fine of up to 250 penalty units.\n\n**Source:** Labour Act, 2003 (Act 651), with the Labour Regulations, 2007 (L.I. 1833)",
-   "sort_order": 130
-  },
-  {
-   "id": "ART-14",
-   "kind": "legal",
-   "category": "law",
-   "title": "Rights of people with disabilities",
-   "summary": "No one may discriminate against a person with a disability, exploit her, or subject her to abusive or degrading treatment (section 4). An employer may not discriminate against a worker or job applicant because of disability.",
-   "body": "**Status:** In force\n\nNo one may discriminate against a person with a disability, exploit her, or subject her to abusive or degrading treatment (section 4). An employer may not discriminate against a worker or job applicant because of disability.\n\nFor you: having a disability is never an excuse for abuse. You have the same right to protection, dignity and services as anyone else.\n\n**Source:** Persons with Disability Act, 2006 (Act 715)",
-   "sort_order": 140
-  },
-  {
-   "id": "ART-15",
-   "kind": "legal",
-   "category": "law",
-   "title": "Gender equity",
-   "summary": "This law sets a framework for gender equity in public, political, social, economic and educational life. It created a Gender Equity Committee that monitors progress, handles complaints and educates the public.",
-   "body": "**Status:** In force\n\nThis law sets a framework for gender equity in public, political, social, economic and educational life. It created a Gender Equity Committee that monitors progress, handles complaints and educates the public.\n\nIt is about equality and fair treatment. It does not replace the police when a crime has been committed.\n\n**Source:** Affirmative Action (Gender Equity) Act, 2024 (Act 1121), with the Affirmative Action (Gender Equity) Regulations, 2026 (L.I. 2522)",
-   "sort_order": 150
-  },
-  {
-   "id": "ART-16",
-   "kind": "legal",
-   "category": "law",
-   "title": "Social protection and support",
-   "summary": "This law sets up a national system of support for people living in poverty or facing vulnerability, including social assistance, social insurance and emergency support, funded through a Social Protection Fund.",
-   "body": "**Status:** In force\n\nThis law sets up a national system of support for people living in poverty or facing vulnerability, including social assistance, social insurance and emergency support, funded through a Social Protection Fund.\n\nIt does not deal with crimes such as sexual assault or domestic violence, but Social Welfare can tell you what support is available.\n\n**Source:** Social Protection Act, 2025 (Act 1148), with the Social Protection Regulations, 2026 (L.I. 2521)",
-   "sort_order": 160
-  },
-  {
-   "id": "ART-17",
-   "kind": "legal",
-   "category": "law",
-   "title": "Protection if you are helping the police or a court",
-   "summary": "This law created the Witness Protection Agency and a Witness Protection Programme for people at risk because they are helping with an investigation or a prosecution. The Agency decides who is admitted, with the Attorney-General.",
-   "body": "**Status:** In force\n\nThis law created the Witness Protection Agency and a Witness Protection Programme for people at risk because they are helping with an investigation or a prosecution. The Agency decides who is admitted, with the Attorney-General.\n\nFor you: if you are threatened or intimidated because you are helping the police or a court case, tell the investigating officer or the prosecutor straight away and ask whether you can be referred. Protection is not automatic, because you have to be assessed.\n\n**Source:** Witness Protection Act, 2018 (Act 975)",
-   "sort_order": 170
-  },
-  {
-   "id": "ART-18",
-   "kind": "legal",
-   "category": "law",
-   "title": "Free legal help",
-   "summary": "This law created the Legal Aid Commission, which gives legal aid to people who cannot afford a lawyer and to people with reasonable grounds to take or defend legal proceedings.",
-   "body": "**Status:** In force\n\nThis law created the Legal Aid Commission, which gives legal aid to people who cannot afford a lawyer and to people with reasonable grounds to take or defend legal proceedings.\n\nFor you: you, or someone helping you, can ask about legal advice and help with reporting, protection orders and court.\n\n**Source:** Legal Aid Commission Act, 2018 (Act 977)",
-   "sort_order": 180
-  },
-  {
-   "id": "ART-19",
-   "kind": "legal",
-   "category": "law",
-   "title": "Complaints about unfair treatment by public bodies",
-   "summary": "CHRAJ investigates violations of human rights, discrimination and unfair treatment by public bodies.",
-   "body": "**Status:** In force\n\nCHRAJ investigates violations of human rights, discrimination and unfair treatment by public bodies.\n\nFor you: if a public body has treated you unfairly or violated your rights, you can ask CHRAJ whether it can take up your complaint. If you are in danger or a crime has been committed, go to the police first.\n\n**Source:** Commission on Human Rights and Administrative Justice Act, 1993 (Act 456); Articles 216 to 230 of the Constitution",
-   "sort_order": 190
-  },
-  {
-   "id": "ART-20",
-   "kind": "legal",
-   "category": "law",
-   "title": "The Constitution of Ghana, 1992",
-   "summary": "Article 12: the Executive, Parliament, the courts and other public bodies must respect and uphold your fundamental rights, and the courts can enforce them.",
-   "body": "**Status:** Supreme law\n\nArticle 12: the Executive, Parliament, the courts and other public bodies must respect and uphold your fundamental rights, and the courts can enforce them.\n\nArticles 13 and 14: you have the right to life. You may not be arrested or detained unlawfully.\n\nArticle 15: your dignity must be respected. Torture and cruel, inhuman or degrading treatment or punishment are forbidden.\n\nArticle 16: no one may hold you in slavery or servitude or force you to work.\n\nArticle 17: everyone is equal before the law. No one may discriminate against you because of gender.\n\nArticle 18(2): your home, property, correspondence and communications are protected from unlawful interference.\n\nArticle 25: you have the right to equal educational opportunities, including free, compulsory basic education.\n\nArticle 26(2): customary practices that dehumanise a person or harm her physical or mental well-being are prohibited.\n\nArticle 27: women have specific protections, including maternity protections and equal opportunity in training and promotion.\n\nArticle 28: children must be given special protection from physical and moral hazards, including abuse and neglect. A child may not be denied medical treatment, education or other benefits because of religious or other beliefs.\n\nArticle 29: persons with disabilities have the right to dignity and protection from exploitation and from abusive or degrading treatment.\n\n**Source:** Constitution of Ghana, 1992",
-   "sort_order": 200
-  },
-  {
-   "id": "ART-21",
-   "kind": "legal",
-   "category": "international",
-   "title": "Promises Ghana has made to protect you",
-   "summary": "These international agreements bind Ghana as a country. Whether a court can apply one directly depends on Ghanaian law, which is why the Ghanaian laws matter.",
-   "body": "These international agreements bind Ghana as a country. Whether a court can apply one directly depends on Ghanaian law, which is why the Ghanaian laws matter.\n\nUN Convention on the Rights of the Child (1989): Ghana was the first country to ratify it, on 5 February 1990. It protects children from all forms of violence, abuse, neglect and exploitation (Article 19), from sexual exploitation and abuse (Article 34), and from abduction, sale and trafficking (Article 35). It also protects your right to be heard (Article 12), to education (Article 28), and to privacy (Article 16).\n\nCEDAW (Convention on the Elimination of All Forms of Discrimination against Women): Ghana ratified it in 1986. It requires an end to discrimination against women in education, work, health and family life, and action against harmful social practices and trafficking.\n\nAfrican Charter on the Rights and Welfare of the Child: Ghana ratified it in 2005. It protects children from abuse and torture (Article 16), harmful social and cultural practices (Article 21), sexual exploitation and abuse (Article 27), and sale, trafficking and abduction (Article 29).\n\nMaputo Protocol (Rights of Women in Africa): Ghana ratified it in 2007. It protects women's and girls' dignity, bodily integrity and security, and their rights to education and health, and calls for an end to harmful practices.\n\n**Source:** UN CRC (1989); CEDAW (1986); African Charter on the Rights and Welfare of the Child (2005); Maputo Protocol (2007)",
-   "sort_order": 210
-  },
-  {
-   "id": "ART-22",
-   "kind": "legal",
-   "category": "about",
-   "title": "About this page (disclaimer)",
-   "summary": "This page explains Ghanaian law in plain language. It is not legal advice and cannot replace the police, a doctor, a lawyer or a court. Laws can change, and how a law applies depends on the facts of each case.",
-   "body": "This page explains Ghanaian law in plain language. It is not legal advice and cannot replace the police, a doctor, a lawyer or a court. Laws can change, and how a law applies depends on the facts of each case.\n\nFor advice about your own situation, contact the Legal Aid Commission or a lawyer.\n\nLast updated: 30 November 2026.",
-   "sort_order": 220
-  },
-  {
-   "id": "ART-H1",
-   "kind": "health",
-   "category": "health",
-   "title": "Getting medical care after an assault",
-   "summary": "Your safety and urgent medical care come first.",
-   "body": "Your safety and urgent medical care come first.\n\nGo to the nearest hospital or clinic. A health worker can treat injuries, check for pregnancy and infections, and explain how injuries can be recorded.\n\nYou can get urgent treatment without first making a police report. Tell the staff that you have experienced violence or sexual assault, and ask about referrals and specialist services.\n\nIf you can, try not to wash or throw away your clothing before you get medical advice. But do not delay care because you already have. You can still get help.\n\nFor an ambulance, call 112 or 193.\n\n**Source:** Verified legal section; verified directory (Ghana Health Service)",
-   "sort_order": 230
-  },
-  {
-   "id": "ART-H2",
-   "kind": "health",
-   "category": "health",
-   "title": "Free medical treatment after domestic violence",
-   "summary": "If the police help you get treatment, you are entitled to free medical treatment from the State. The police give you a medical form and, where needed, send you to a health facility.",
-   "body": "**Status:** In force\n\nIf the police help you get treatment, you are entitled to free medical treatment from the State. The police give you a medical form and, where needed, send you to a health facility.\n\nIn an emergency or a life-threatening situation, you can receive free treatment before you make a police complaint.\n\nA court can also order the person who harmed you to pay your medical costs.\n\n**Source:** Domestic Violence Act, 2007 (Act 732), sections 8 and 17",
-   "sort_order": 240
-  },
-  {
-   "id": "ART-H3",
-   "kind": "health",
-   "category": "health",
-   "title": "Support for your mind and feelings after abuse",
-   "summary": "Distress after abuse is understandable. Being upset or distressed is never a reason for anyone to say you are lying.",
-   "body": "Distress after abuse is understandable. Being upset or distressed is never a reason for anyone to say you are lying.\n\nThe Mental Health Authority supports mental-health care and referrals. The Ghana Health Service can give psychological support or refer you to specialist care.\n\nThe Orange Support Centre (0800 111 222) offers emotional support. The Ghana Internet Safety Foundation's ShieldHER programme supports young women affected by online abuse.\n\nA court can order the person who harmed you to attend counselling, and you can ask for counselling as part of a domestic violence complaint.\n\n**Source:** Verified legal section; verified directory",
-   "sort_order": 250
-  },
-  {
-   "id": "ART-H4",
-   "kind": "health",
-   "category": "health",
-   "title": "Calling an ambulance",
-   "summary": "The National Ambulance Service gives emergency medical care and takes people to hospital, including after serious injuries from violence or sexual assault. It is available 24 hours a day, 7 days a week.",
-   "body": "The National Ambulance Service gives emergency medical care and takes people to hospital, including after serious injuries from violence or sexual assault. It is available 24 hours a day, 7 days a week.\n\nCall 112 (the Ministry of the Interior also lists 193). Say where you are, what has happened and a number where you can be reached.\n\nThe ambulance service looks after your health. Crimes are investigated by the police.\n\n**Source:** Verified directory (National Ambulance Service)",
-   "sort_order": 260
-  },
-  {
-   "id": "ART-H5",
-   "kind": "health",
-   "category": "health",
-   "title": "Using hospitals and clinics (Ghana Health Service)",
-   "summary": "Public hospitals, health centres and clinics can treat injuries, give sexual and reproductive health services and psychological support, and refer you to specialist care.",
-   "body": "Public hospitals, health centres and clinics can treat injuries, give sexual and reproductive health services and psychological support, and refer you to specialist care.\n\nGo to the nearest suitable facility and explain that you have experienced violence or sexual assault. You do not need a police report first.\n\nThe Ghana Health Service head office (030 398 2351) is for administrative enquiries only, not for medical care.\n\n**Source:** Verified directory (Ghana Health Service)",
-   "sort_order": 270
-  }
- ]
+  ],
+  "legal_version": "plain-language-2026-12-02"
 }

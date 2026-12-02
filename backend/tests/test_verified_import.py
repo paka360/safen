@@ -80,3 +80,18 @@ def test_later_edits_survive_a_redeploy_but_force_restores():
         assert db.query(Organisation).filter_by(slug="chraj").one().hours == "Edited in the admin panel"
     assert import_verified.run(force=True) is True
     assert c.get("/api/organisations/chraj").json()["hours"] == "Monday to Friday, 8:00 a.m. to 6:00 p.m."
+
+
+def test_new_legal_wording_reapplies_without_touching_the_directory():
+    from app.models import Article, ContentSource
+    with SessionLocal() as db:
+        db.query(Organisation).filter_by(slug="chraj").one().hours = "Edited in the admin panel"
+        db.query(Article).filter_by(slug="free-legal-help").one().body = "Old wording"
+        db.query(ContentSource).filter_by(document_type="import-marker", title="plain-language-2026-12-02").delete()
+        db.commit()
+    assert import_verified.run() is True  # only the legal part is missing its marker
+    with SessionLocal() as db:
+        assert db.query(Organisation).filter_by(slug="chraj").one().hours == "Edited in the admin panel"
+        assert "Legal Aid Commission" in db.query(Article).filter_by(slug="free-legal-help").one().body
+    assert import_verified.run() is False
+    import_verified.run(force=True)  # put the directory back for any test that runs after this one
