@@ -48,7 +48,7 @@ def test_categories_are_the_six_from_the_workbook():
 def test_articles_are_published_in_workbook_order_with_paragraphs():
     legal = c.get("/api/articles", params={"kind": "legal"}).json()
     health = c.get("/api/articles", params={"kind": "health"}).json()
-    assert len(legal) == 22 and len(health) == 5
+    assert len(legal) == 33 and len(health) == 5
     assert legal[0]["title"] == "It is not your fault" and legal[-1]["title"] == "About this page (disclaimer)"
     assert legal[0]["last_reviewed_at"] == "2026-11-30"
     body = c.get("/api/articles/cyberbullying-a-proposed-law-not-yet-in-force").json()["body"]
@@ -87,7 +87,7 @@ def test_new_legal_wording_reapplies_without_touching_the_directory():
     with SessionLocal() as db:
         db.query(Organisation).filter_by(slug="chraj").one().hours = "Edited in the admin panel"
         db.query(Article).filter_by(slug="free-legal-help").one().body = "Old wording"
-        db.query(ContentSource).filter_by(document_type="import-marker", title="plain-language-2026-12-02").delete()
+        db.query(ContentSource).filter_by(document_type="import-marker", title="plain-language-2026-12-03").delete()
         db.commit()
     assert import_verified.run() is True  # only the legal part is missing its marker
     with SessionLocal() as db:
