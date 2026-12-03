@@ -8,7 +8,7 @@ import LowDataToggle from '../components/layout/LowDataToggle.jsx'
 
 export const NAV = [
   ['/safety', 'Safety & Aid'], ['/health', 'Health Resources'],
-  ['/rights', 'Know Your Rights'], ['/emergency', 'Community Network'],
+  ['/rights', 'Know Your Rights'], ['/opportunities', 'Opportunities'], ['/emergency', 'Community Network'],
 ]
 
 export default function PublicLayout() {

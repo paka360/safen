@@ -27,6 +27,7 @@ async function cached(key, fn) {
 
 export const getCategories = () => cached('categories', () => get('/categories'))
 export const getArticles = (kind) => cached(`articles:${kind}`, () => get('/articles', { kind }))
+export const getOpportunities = () => cached('opportunities', () => get('/opportunities'))
 export const getArticle = (slug) => cached(`article:${slug}`, () => get(`/articles/${encodeURIComponent(slug)}`))
 
 export async function getOrganisations(q, category) {
@@ -59,3 +60,16 @@ export async function postChat(message, history) {
 
 // Keep only digits and a leading +, so brackets, dashes and spaces never break the phone link.
 export const telHref = (v) => `tel:${v.replace(/[^\d+]/g, '')}`
+
+export async function postFeedback(kind, message, page, website) {
+  const res = await fetch(`${BASE}/api/feedback`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ kind, message, page: page || null, website: website || null }),
+  })
+  if (!res.ok) {
+    let msg = 'Your message could not be sent. Please try again.'
+    try { const d = (await res.json()).detail; if (typeof d === 'string') msg = d } catch { /* keep default */ }
+    throw new Error(msg)
+  }
+  return res.json()
+}

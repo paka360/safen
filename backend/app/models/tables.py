@@ -151,3 +151,22 @@ class Feedback(Base):
     message: Mapped[str] = mapped_column(Text)
     page: Mapped[str | None] = mapped_column(String(120))
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class Opportunity(TimestampMixin, Base):
+    """An opportunity for women (scholarship, training, funding, job). Shown only once a reviewer has verified it."""
+    __tablename__ = "opportunities"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    slug: Mapped[str] = mapped_column(String(160), unique=True)
+    title: Mapped[str] = mapped_column(String(250))
+    organiser: Mapped[str] = mapped_column(String(200))
+    category: Mapped[str] = mapped_column(String(30), index=True)  # scholarship | training | funding | job | other
+    summary: Mapped[str | None] = mapped_column(Text)
+    who_can_apply: Mapped[str | None] = mapped_column(Text)
+    apply_url: Mapped[str | None] = mapped_column(String(500))  # the organiser's own page
+    location: Mapped[str | None] = mapped_column(String(80))
+    deadline: Mapped[date | None] = mapped_column(Date)  # null => no deadline listed
+    verified_at: Mapped[date | None] = mapped_column(Date)
+    verified_by: Mapped[str | None] = mapped_column(String(120))
+    review_status: Mapped[str] = mapped_column(String(20), default="unreviewed", server_default="unreviewed")
+    is_active: Mapped[bool] = mapped_column(Boolean, default=True, server_default="true")

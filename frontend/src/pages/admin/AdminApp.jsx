@@ -3,6 +3,8 @@ import { api } from '../../services/admin.js'
 import Login from './Login.jsx'
 import Orgs from './Orgs.jsx'
 import Articles from './Articles.jsx'
+import AdminOpportunities from './AdminOpportunities.jsx'
+import AdminFeedback from './AdminFeedback.jsx'
 
 export default function AdminApp() {
   const [me, setMe] = useState(undefined) // undefined = checking, null = signed out
@@ -22,8 +24,13 @@ export default function AdminApp() {
         <h1 className="text-3xl">SAFEN staff</h1>
         <p className="text-base">{me.email} ({me.role}) <button onClick={logout} className="ml-3 font-bold underline">Sign out</button></p>
       </div>
-      <div className="mb-6 flex gap-3"><button className={tabCls('orgs')} onClick={() => setTab('orgs')}>Organisations</button><button className={tabCls('articles')} onClick={() => setTab('articles')}>Articles</button></div>
-      {tab === 'orgs' ? <Orgs me={me} /> : <Articles me={me} />}
+      <div className="mb-6 flex flex-wrap gap-3">
+        <button className={tabCls('orgs')} onClick={() => setTab('orgs')}>Organisations</button>
+        <button className={tabCls('articles')} onClick={() => setTab('articles')}>Articles</button>
+        <button className={tabCls('opps')} onClick={() => setTab('opps')}>Opportunities</button>
+        <button className={tabCls('feedback')} onClick={() => setTab('feedback')}>Feedback</button>
+      </div>
+      {tab === 'orgs' ? <Orgs me={me} /> : tab === 'articles' ? <Articles me={me} /> : tab === 'opps' ? <AdminOpportunities me={me} /> : <AdminFeedback />}
     </div>
   )
 }

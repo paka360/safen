@@ -1,4 +1,5 @@
 import re
+from datetime import date
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
@@ -58,3 +59,29 @@ class ArticleIn(Base):
     category: str | None = Field(None, max_length=80)
     summary: str | None = Field(None, max_length=1000)
     body: str | None = Field(None, max_length=100000)
+
+
+class OpportunityIn(Base):
+    title: str = Field(min_length=1, max_length=250)
+    organiser: str = Field(min_length=1, max_length=200)
+    category: Literal["scholarship", "training", "funding", "job", "other"]
+    summary: str | None = Field(None, max_length=2000)
+    who_can_apply: str | None = Field(None, max_length=1000)
+    apply_url: str | None = Field(None, max_length=500)
+    location: str | None = Field(None, max_length=80)
+    deadline: date | None = None
+    is_active: bool = True
+
+    @field_validator("apply_url")
+    @classmethod
+    def https_only(cls, v):
+        if v and not re.match(r"^https://", v):
+            raise ValueError("The link must start with https://")
+        return v or None
+
+
+class FeedbackIn(Base):
+    kind: Literal["wrong_number", "missing", "idea", "other"]
+    message: str = Field(min_length=5, max_length=1500)
+    page: str | None = Field(None, max_length=120)
+    website: str | None = Field(None, max_length=200)  # honeypot: real visitors never see or fill this
