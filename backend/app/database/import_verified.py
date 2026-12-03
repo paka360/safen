@@ -3,8 +3,8 @@ workbook) as VERIFIED and PUBLISHED content.
 
 Runs once per part: marker rows record what was imported, so redeploying never overwrites later edits made
 in the admin panel. There are two parts with their own marker: the directory (categories, organisations and
-health articles, "version") and the legal articles ("legal_version"). Changing only the wording of the legal
-articles means bumping "legal_version", which re-applies those 22 articles and leaves the directory alone.
+health articles, "version") and the legal and safety articles ("legal_version"). Changing only the wording of the legal
+articles means bumping "legal_version", which re-applies the legal and safety articles and leaves the directory alone.
 Use --force to apply both again (this overwrites them with the file's text).
 Run from backend/: python -m app.database.import_verified [--force]"""
 import json
@@ -60,7 +60,8 @@ def run(path: Path = DEFAULT, force: bool = False) -> bool:
                                           review_status="verified", verified_at=org_day))
 
         for a in data["articles"]:
-            if (a["kind"] == "legal" and not do_legal) or (a["kind"] != "legal" and not do_base):
+            in_legal_part = a["kind"] in ("legal", "safety")  # the part that "legal_version" controls
+            if (in_legal_part and not do_legal) or (not in_legal_part and not do_base):
                 continue
             slug = slugify(a["title"])
             row = db.scalar(select(Article).where(Article.slug == slug)) or Article(slug=slug)
