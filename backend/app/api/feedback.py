@@ -9,7 +9,8 @@ from app.schemas.admin import FeedbackIn
 router = APIRouter(prefix="/api")
 # Remembers a visitor only in memory (to slow down spam). Nothing about her is written to the database.
 limiter = AttemptLimiter(limit=5, window=3600)
-LABELS = {"wrong_number": "Wrong number or detail", "missing": "Something is missing", "idea": "Idea or comment", "other": "Other"}
+LABELS = {"wrong_number": "Wrong number or detail", "missing": "Something is missing", "idea": "Idea or comment",
+          "scam": "Suspicious listing", "suggestion": "Suggested opportunity", "other": "Other"}
 
 
 @router.post("/feedback", status_code=201)

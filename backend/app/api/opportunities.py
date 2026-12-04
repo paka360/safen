@@ -12,7 +12,7 @@ router = APIRouter(prefix="/api")
 
 
 @router.get("/opportunities")
-def opportunities(category: str | None = Query(None, pattern="^(scholarship|training|funding|job|other)$"),
+def opportunities(category: str | None = Query(None, pattern="^(scholarship|job|internship|grant|training|mentorship|business|volunteer|other)$"),
                   db: Session = Depends(get_db)):
     """Only verified, active listings whose deadline has not passed (unless a dev-only flag is on)."""
     stmt = select(Opportunity).order_by(Opportunity.deadline.asc().nulls_last(), Opportunity.title)
@@ -22,7 +22,8 @@ def opportunities(category: str | None = Query(None, pattern="^(scholarship|trai
     if category:
         stmt = stmt.where(Opportunity.category == category)
     return [{"slug": o.slug, "title": o.title, "organiser": o.organiser, "category": o.category, "summary": o.summary,
-             "who_can_apply": o.who_can_apply, "apply_url": o.apply_url, "location": o.location,
+             "who_can_apply": o.who_can_apply, "apply_url": o.apply_url, "how_to_apply": o.how_to_apply,
+             "no_fee_confirmed": o.no_fee_confirmed, "location": o.location,
              "deadline": o.deadline.isoformat() if o.deadline else None,
              "verified_at": o.verified_at.isoformat() if o.verified_at else None}
             for o in db.scalars(stmt).all()]

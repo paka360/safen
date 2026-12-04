@@ -160,10 +160,12 @@ class Opportunity(TimestampMixin, Base):
     slug: Mapped[str] = mapped_column(String(160), unique=True)
     title: Mapped[str] = mapped_column(String(250))
     organiser: Mapped[str] = mapped_column(String(200))
-    category: Mapped[str] = mapped_column(String(30), index=True)  # scholarship | training | funding | job | other
+    category: Mapped[str] = mapped_column(String(30), index=True)  # scholarship | job | internship | grant | training | mentorship | business | volunteer | other
     summary: Mapped[str | None] = mapped_column(Text)
     who_can_apply: Mapped[str | None] = mapped_column(Text)
     apply_url: Mapped[str | None] = mapped_column(String(500))  # the organiser's own page
+    how_to_apply: Mapped[str | None] = mapped_column(Text)  # e.g. "Email careers@... with the subject ..."
+    no_fee_confirmed: Mapped[bool] = mapped_column(Boolean, default=False, server_default="false")
     location: Mapped[str | None] = mapped_column(String(80))
     deadline: Mapped[date | None] = mapped_column(Date)  # null => no deadline listed
     verified_at: Mapped[date | None] = mapped_column(Date)

@@ -39,9 +39,9 @@ def test_only_verified_and_current_opportunities_show():
 
 
 def test_category_filter():
-    add("a", category="job")
-    add("b", category="funding")
-    assert [o["slug"] for o in c.get("/api/opportunities", params={"category": "job"}).json()] == ["a"]
+    add("a", category="internship")
+    add("b", category="grant")
+    assert [o["slug"] for o in c.get("/api/opportunities", params={"category": "internship"}).json()] == ["a"]
     assert c.get("/api/opportunities", params={"category": "nonsense"}).status_code == 422
 
 
@@ -59,3 +59,12 @@ def test_feedback_rejects_short_messages_and_ignores_bots():
     assert c.post("/api/feedback", json={"kind": "idea", "message": "buy cheap things now", "website": "http://spam"}).status_code == 201
     with SessionLocal() as db:
         assert db.query(Feedback).count() == 0  # the bot's message was dropped
+
+
+def test_new_fields_and_scam_reports():
+    add("full", how_to_apply="Email careers@example.org", no_fee_confirmed=True)
+    o = c.get("/api/opportunities").json()[0]
+    assert o["how_to_apply"] == "Email careers@example.org" and o["no_fee_confirmed"] is True
+    assert c.post("/api/feedback", json={"kind": "scam", "message": "Asked me to pay a fee", "page": "Full"}).status_code == 201
+    with SessionLocal() as db:
+        assert db.query(Feedback).one().message.startswith("[Suspicious listing]")

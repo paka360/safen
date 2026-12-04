@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { postFeedback, telHref } from '../services/api.js'
 import PageHeader from '../components/layout/PageHeader.jsx'
 
@@ -6,13 +7,16 @@ const KINDS = [
   ['wrong_number', 'A phone number or detail is wrong'],
   ['missing', 'Something is missing'],
   ['idea', 'An idea or comment'],
+  ['suggestion', 'I want to suggest an opportunity'],
+  ['scam', 'I think a listing is a scam or wrong'],
   ['other', 'Something else'],
 ]
 
 export default function Feedback() {
-  const [kind, setKind] = useState('')
+  const [params] = useSearchParams() // links like /feedback?kind=scam&about=Title fill these in
+  const [kind, setKind] = useState(KINDS.some(([v]) => v === params.get('kind')) ? params.get('kind') : '')
   const [message, setMessage] = useState('')
-  const [page, setPage] = useState('')
+  const [page, setPage] = useState((params.get('about') ?? '').slice(0, 120))
   const [trap, setTrap] = useState('') // hidden field: real visitors never fill it
   const [state, setState] = useState('idle') // idle | sending | done
   const [error, setError] = useState('')
@@ -58,6 +62,9 @@ export default function Feedback() {
                   </label>))}
               </div>
             </fieldset>
+
+            {kind === 'scam' && <p className="mb-5 rounded-xl border-l-4 border-gold bg-white p-4 text-base">Do not pay anything or send documents to the person who contacted you. Tell us what the listing asked you to do. If you are in danger, call 112.</p>}
+            {kind === 'suggestion' && <p className="mb-5 rounded-xl border-l-4 border-gold bg-white p-4 text-base">Please include the organisation's name, what it offers, the deadline and its official website. Do not send a private person's phone number. Our team checks it before it is shown.</p>}
 
             <label className="mb-5 block text-base font-bold">Your message
               <textarea value={message} onChange={(e) => setMessage(e.target.value)} rows={6} maxLength={1500}

@@ -204,7 +204,8 @@ def unpublish_article(art_id: int, user: AdminUser = Depends(require_reviewer), 
 # ---------- opportunities ----------
 def opp_admin(o: Opportunity) -> dict:
     return {"id": o.id, "slug": o.slug, "title": o.title, "organiser": o.organiser, "category": o.category,
-            "summary": o.summary, "who_can_apply": o.who_can_apply, "apply_url": o.apply_url, "location": o.location,
+            "summary": o.summary, "who_can_apply": o.who_can_apply, "apply_url": o.apply_url,
+            "how_to_apply": o.how_to_apply, "no_fee_confirmed": o.no_fee_confirmed, "location": o.location,
             "deadline": o.deadline, "is_active": o.is_active, "review_status": o.review_status,
             "verified_at": o.verified_at, "verified_by": o.verified_by}
 

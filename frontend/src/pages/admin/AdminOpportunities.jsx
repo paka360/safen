@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react'
 import { api } from '../../services/admin.js'
 
-const EMPTY = { title: '', organiser: '', category: 'scholarship', summary: '', who_can_apply: '', apply_url: '', location: '', deadline: '', is_active: true }
+const EMPTY = { title: '', organiser: '', category: 'scholarship', summary: '', who_can_apply: '', apply_url: '', how_to_apply: '', no_fee_confirmed: false, location: '', deadline: '', is_active: true }
 const inp = 'mt-1 w-full border-2 border-plum/40 bg-white p-2 font-normal'
-const CATS = [['scholarship', 'Scholarships and school fees'], ['training', 'Skills training'], ['funding', 'Business funding'], ['job', 'Jobs'], ['other', 'Other']]
+const CATS = [['scholarship', 'Scholarships and fellowships'], ['job', 'Jobs and careers'], ['internship', 'Internships'], ['grant', 'Grants and competitions'],
+  ['training', 'Training and workshops'], ['mentorship', 'Mentorship and networking'], ['business', 'Entrepreneurship and business'], ['volunteer', 'Volunteering'], ['other', 'Other']]
 
 function Form({ initial, onSave, onCancel }) {
   const [f, setF] = useState({ ...EMPTY, ...initial })
@@ -12,8 +13,8 @@ function Form({ initial, onSave, onCancel }) {
   const save = async (e) => {
     e.preventDefault(); setError('')
     const body = {
-      title: f.title, organiser: f.organiser, category: f.category, is_active: f.is_active,
-      summary: f.summary || null, who_can_apply: f.who_can_apply || null, apply_url: f.apply_url || null,
+      title: f.title, organiser: f.organiser, category: f.category, is_active: f.is_active, no_fee_confirmed: f.no_fee_confirmed,
+      summary: f.summary || null, who_can_apply: f.who_can_apply || null, apply_url: f.apply_url || null, how_to_apply: f.how_to_apply || null,
       location: f.location || null, deadline: f.deadline || null,
     }
     try { onSave(await (initial.id ? api('PUT', `/opportunities/${initial.id}`, body) : api('POST', '/opportunities', body))) } catch (err) { setError(err.message) }
@@ -21,7 +22,7 @@ function Form({ initial, onSave, onCancel }) {
   return (
     <form onSubmit={save} className="space-y-3 rounded-2xl bg-white p-5">
       <h2 className="text-2xl">{initial.id ? 'Edit opportunity' : 'New opportunity'}</h2>
-      <p className="text-base">Saving removes verification. A reviewer must check it again before it shows on the site. Only add opportunities from official sources, and link to the organiser's own page.</p>
+      <p className="text-base">Saving removes verification. A reviewer must check it again before it shows on the site. Only add opportunities from official sources and link to the organiser's own page. Use the organisation's official email or phone, never a private person's number. Check that nothing asks for a fee.</p>
       <label className="block text-base font-bold">Title<input className={inp} value={f.title} onChange={set('title')} required /></label>
       <label className="block text-base font-bold">Offered by (organisation)<input className={inp} value={f.organiser} onChange={set('organiser')} required /></label>
       <label className="block text-base font-bold">Type
@@ -29,7 +30,9 @@ function Form({ initial, onSave, onCancel }) {
       <label className="block text-base font-bold">Short description<textarea className={inp} rows="3" value={f.summary ?? ''} onChange={set('summary')} /></label>
       <label className="block text-base font-bold">Who can apply<textarea className={inp} rows="2" value={f.who_can_apply ?? ''} onChange={set('who_can_apply')} /></label>
       <label className="block text-base font-bold">Official page (must start with https://)<input className={inp} value={f.apply_url ?? ''} onChange={set('apply_url')} /></label>
-      <label className="block text-base font-bold">Region or town (optional)<input className={inp} value={f.location ?? ''} onChange={set('location')} /></label>
+      <label className="block text-base font-bold">How to apply (optional, e.g. "Email careers@... with the subject ...")<textarea className={inp} rows="2" value={f.how_to_apply ?? ''} onChange={set('how_to_apply')} /></label>
+      <label className="flex items-center gap-2 text-base font-bold"><input type="checkbox" checked={f.no_fee_confirmed} onChange={(e) => setF({ ...f, no_fee_confirmed: e.target.checked })} />I checked with the organiser: there is no application fee</label>
+      <label className="block text-base font-bold">Region or town (or "Nationwide" / "Online")<input className={inp} value={f.location ?? ''} onChange={set('location')} /></label>
       <label className="block text-base font-bold">Deadline (leave empty if none)<input type="date" className={inp} value={f.deadline ?? ''} onChange={set('deadline')} /></label>
       <label className="flex items-center gap-2 text-base font-bold"><input type="checkbox" checked={f.is_active} onChange={(e) => setF({ ...f, is_active: e.target.checked })} />Show on the site</label>
       {error && <p className="border-l-4 border-alert p-3 text-base" role="alert">{error}</p>}
