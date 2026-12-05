@@ -70,6 +70,6 @@ app.include_router(opportunities.router)
 app.include_router(feedback.router)
 
 
-@app.get("/api/health")
+@app.api_route("/api/health", methods=["GET", "HEAD"])  # uptime monitors usually check with HEAD
 def health():
     return {"status": "ok"}
