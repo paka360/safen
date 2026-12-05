@@ -5,6 +5,7 @@ import EmergencyButton from '../components/safety/EmergencyButton.jsx'
 import SafetyBar from '../components/layout/SafetyBar.jsx'
 import AdinkraBackground from '../components/layout/AdinkraBackground.jsx'
 import LowDataToggle from '../components/layout/LowDataToggle.jsx'
+import { SectionBand, SectionEnd, SectionRail, sectionFor } from '../components/layout/SectionMarker.jsx'
 
 export const NAV = [
   ['/safety', 'Safety & Aid'], ['/health', 'Health Resources'],
@@ -14,6 +15,7 @@ export const NAV = [
 export default function PublicLayout() {
   const [open, setOpen] = useState(false)
   const { pathname } = useLocation()
+  const sec = sectionFor(pathname) // the section this page belongs to, if it is one of the main ones
   const hideFab = pathname.startsWith('/emergency') || pathname.startsWith('/assistant') // these pages have their own help controls
   const link = ({ isActive }) =>
     `block py-3 font-bold text-ink lg:py-2 ${isActive ? 'underline decoration-gold decoration-4 underline-offset-8' : ''}`
@@ -22,6 +24,7 @@ export default function PublicLayout() {
       <AdinkraBackground />
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[60] focus:bg-white focus:p-2">Skip to content</a>
       <SafetyBar />
+      <SectionRail sec={sec} />
       <header className="border-b border-ink/10">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
           <Link to="/" className="flex items-center gap-3" aria-label="SAFEN home">
@@ -44,7 +47,9 @@ export default function PublicLayout() {
           </nav>
         )}
       </header>
-      <main id="main" className={`flex-1 ${hideFab ? '' : 'pb-20 md:pb-0'}`}><Outlet /></main>
+      <SectionBand sec={sec} />
+      <main id="main" className={`flex-1 ${sec ? sec.tint : ''} ${hideFab ? '' : 'pb-20 md:pb-0'}`}><Outlet /></main>
+      <SectionEnd sec={sec} />
       <footer className="mt-16 bg-forest px-5 py-10 text-base text-white">
         <div className="mx-auto max-w-6xl space-y-5">
           <div className="flex items-center gap-3">
